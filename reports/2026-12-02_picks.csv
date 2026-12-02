@@ -1,0 +1,4 @@
+pick_id,div,date,time,home,away,market,outcome,label,p_model,p_market,p_final,market_source,price_source,kickoff_utc,fair_odds,min_odds,best_odds,avg_odds,edge_best,stake,is_candidate,naive_odds,league,manual
+20261202-E0-Hull-NottmForest-H,E0,2026-12-02,20:30,Hull,Nott'm Forest,1X2,H,主胜 Hull,0.4515799256916213,0.24625289648901533,0.30785100524979714,average,market_avg,,3.2483246211542425,3.34577435978887,3.8,3.8,0.16983381994922908,1.0,True,,英超,False
+20261202-SC0-Rangers-DundeeUnited-U25,SC0,2026-12-02,20:45,Rangers,Dundee United,OU25,U25,小于 2.5 球,0.34530059069313224,0.25458248472505085,0.28179791651547526,average,market_avg,,3.5486422765836307,3.6551015448811395,3.66,3.66,0.031380374446639436,1.0,True,,苏超,False
+20261203-E0-Tottenham-Fulham-A,E0,2026-12-03,21:00,Tottenham,Fulham,1X2,A,客胜 Fulham,0.3043588756680663,0.20751563355522895,0.23656860618908016,average,market_avg,,4.227103570964689,4.35391667809363,4.5,4.5,0.06455872785086081,1.0,True,,英超,False
