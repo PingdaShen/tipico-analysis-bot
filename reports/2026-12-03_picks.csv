@@ -1,0 +1,2 @@
+pick_id,div,date,time,home,away,market,outcome,label,p_model,p_market,p_final,market_source,price_source,kickoff_utc,fair_odds,min_odds,best_odds,avg_odds,edge_best,stake,is_candidate,naive_odds,league,manual
+20261203-E0-Tottenham-Fulham-A,E0,2026-12-03,21:00,Tottenham,Fulham,1X2,A,客胜 Fulham,0.30435886983935195,0.20751563355522895,0.23656860444046585,average,market_avg,,4.227103602209637,4.353916710275927,4.5,4.5,0.06455871998209628,1.0,True,,英超,False
