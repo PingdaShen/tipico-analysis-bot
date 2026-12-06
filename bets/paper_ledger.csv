@@ -209,3 +209,6 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261206-G1-Kalamata-Levadeiakos-O25,2026-12-05,2026-12-06,G1,Kalamata,Levadeiakos,OU25,O25,大于 2.5 球,2.06,1.0,0.4988,open,,,,,,,single,,
 20261206-I1-Milan-Parma-U25,2026-12-05,2026-12-06,I1,Milan,Parma,OU25,U25,小于 2.5 球,2.38,1.0,0.4329,open,,,,,,,single,,
 20261206-SP1-AthBilbao-RealMadrid-U25,2026-12-05,2026-12-06,SP1,Ath Bilbao,Real Madrid,OU25,U25,小于 2.5 球,2.58,1.0,0.3991,open,,,,,,,single,,
+20261207-I1-Venezia-Sassuolo-A,2026-12-06,2026-12-07,I1,Venezia,Sassuolo,1X2,A,客胜 Sassuolo,2.97,1.0,0.3465,open,,,,,,,single,,
+20261207-I1-Fiorentina-Cagliari-A,2026-12-06,2026-12-07,I1,Fiorentina,Cagliari,1X2,A,客胜 Cagliari,4.7,1.0,0.2193,open,,,,,,,single,,
+20261207-SP2-Cordoba-LasPalmas-A,2026-12-06,2026-12-07,SP2,Cordoba,Las Palmas,1X2,A,客胜 Las Palmas,3.83,1.0,0.2693,open,,,,,,,single,,
