@@ -212,3 +212,8 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261207-I1-Venezia-Sassuolo-A,2026-12-06,2026-12-07,I1,Venezia,Sassuolo,1X2,A,客胜 Sassuolo,2.97,1.0,0.3465,open,,,,,,,single,,
 20261207-I1-Fiorentina-Cagliari-A,2026-12-06,2026-12-07,I1,Fiorentina,Cagliari,1X2,A,客胜 Cagliari,4.7,1.0,0.2193,open,,,,,,,single,,
 20261207-SP2-Cordoba-LasPalmas-A,2026-12-06,2026-12-07,SP2,Cordoba,Las Palmas,1X2,A,客胜 Las Palmas,3.83,1.0,0.2693,open,,,,,,,single,,
+20261208-CL-Roma-SpLisbon-U25,2026-12-07,2026-12-08,CL,Roma,Sp Lisbon,OU25,U25,小于 2.5 球,2.76,1.0,0.3735,open,,,,,,,single,,2026-12-08 20:00:00
+20261208-CL-AstonVilla-ParisSG-H,2026-12-07,2026-12-08,CL,Aston Villa,Paris SG,1X2,H,主胜 Aston Villa,3.53,1.0,0.292,open,,,,,,,single,,2026-12-08 20:00:00
+20261208-CL-Napoli-ClubBrugge-U25,2026-12-07,2026-12-08,CL,Napoli,Club Brugge,OU25,U25,小于 2.5 球,2.86,1.0,0.3606,open,,,,,,,single,,2026-12-08 20:00:00
+20261208-CL-ManUnited-RBLeipzig-U25,2026-12-07,2026-12-08,CL,Man United,RB Leipzig,OU25,U25,小于 2.5 球,3.4,1.0,0.3031,open,,,,,,,single,,2026-12-08 20:00:00
+20261208-CL-Barcelona-ManCity-A,2026-12-07,2026-12-08,CL,Barcelona,Man City,1X2,A,客胜 Man City,3.17,1.0,0.3254,open,,,,,,,single,,2026-12-08 20:00:00
