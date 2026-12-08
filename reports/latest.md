@@ -1,14 +1,13 @@
-# 投注建议 · 2026-12-07
+# 投注建议 · 2026-12-08
 
-覆盖 12-07 至 12-08 开赛的比赛 · 本金 €10 · 最低赔率 1.50 · 最低优势 3% · 分析了 18 场比赛
+覆盖 12-08 至 12-09 开赛的比赛 · 本金 €10 · 最低赔率 1.50 · 最低优势 3% · 分析了 53 场比赛
 
 ## 联赛
 
 | # | 比赛 | 赛事 | 日期 | 选项 | 公平赔率 | **Tipico 最低赔率** | 可得赔率 | 注额 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Venezia vs Sassuolo | 意甲 | 12-07 18:30 | 客胜 Sassuolo | 2.89 | **2.97** | 3.16* | €1.00 |
-| 2 | Fiorentina vs Cagliari | 意甲 | 12-07 20:45 | 客胜 Cagliari | 4.56 | **4.70** | 4.85* | €1.00 |
-| 3 | Cordoba vs Las Palmas | 西乙 | 12-07 18:30 | 客胜 Las Palmas | 3.71 | **3.83** | 3.93* | €1.00 |
+| 1 | Solihull vs Worthing | 英格兰国家联赛 | 12-08 20:45 | 客胜 Worthing | 2.55 | **2.62** | 2.64* | €1.00 |
+| 2 | Castellon vs Eibar | 西乙 | 12-09 21:00 | 小于 2.5 球 | 2.08 | **2.15** | 2.17* | €1.00 |
 
 ## 欧战 / 国家队
 
@@ -18,62 +17,70 @@
 
 | # | 比赛 | 赛事 | 日期 | 选项 | 公平赔率 | **Tipico 最低赔率** | 可得赔率 | 注额 |
 |---|---|---|---|---|---|---|---|---|
-| 4 | Roma vs Sp Lisbon | 欧冠 | 12-08 21:00 | 小于 2.5 球 | 2.68 | **2.76** | 2.83* | €1.00 |
-| 5 | Aston Villa vs Paris SG | 欧冠 | 12-08 21:00 | 主胜 Aston Villa | 3.42 | **3.53** | 3.59* | €1.00 |
-| 6 | Napoli vs Club Brugge | 欧冠 | 12-08 21:00 | 小于 2.5 球 | 2.77 | **2.86** | 2.90* | €1.00 |
-| 7 | Man United vs RB Leipzig | 欧冠 | 12-08 21:00 | 小于 2.5 球 | 3.30 | **3.40** | 3.46* | €1.00 |
-| 8 | Barcelona vs Man City | 欧冠 | 12-08 21:00 | 客胜 Man City | 3.07 | **3.17** | 3.20* | €1.00 |
+| 3 | Roma vs Sp Lisbon | 欧冠 | 12-08 21:00 | 客胜 Sp Lisbon | 4.56 | **4.69** | 5.46* | €1.00 |
+| 4 | Napoli vs Club Brugge | 欧冠 | 12-08 21:00 | 小于 2.5 球 | 3.06 | **3.15** | 3.42* | €1.00 |
+| 5 | Man United vs RB Leipzig | 欧冠 | 12-08 21:00 | 小于 2.5 球 | 3.48 | **3.58** | 3.71* | €1.00 |
+| 6 | Barcelona vs Man City | 欧冠 | 12-08 21:00 | 客胜 Man City | 3.03 | **3.12** | 3.19* | €1.00 |
+| 7 | Betis vs Como | 欧冠 | 12-09 18:45 | 主胜 Betis | 2.42 | **2.49** | 2.57* | €1.00 |
+| 8 | Liverpool vs Porto | 欧冠 | 12-09 21:00 | 小于 2.5 球 | 2.53 | **2.61** | 2.65* | €1.00 |
+| 9 | Stuttgart vs Lille | 欧冠 | 12-09 21:00 | 客胜 Lille | 3.53 | **3.64** | 3.67* | €1.00 |
 
 ## 投注 ID
 
 record-bet 和 record-close 表单要填这个（点代码块右上角可直接复制）：
 
-**1. Venezia vs Sassuolo — 客胜 Sassuolo**
+**1. Roma vs Sp Lisbon — 客胜 Sp Lisbon**
 
 ```
-20261207-I1-Venezia-Sassuolo-A
+20261208-CL-Roma-SpLisbon-A
 ```
 
-**2. Fiorentina vs Cagliari — 客胜 Cagliari**
-
-```
-20261207-I1-Fiorentina-Cagliari-A
-```
-
-**3. Cordoba vs Las Palmas — 客胜 Las Palmas**
-
-```
-20261207-SP2-Cordoba-LasPalmas-A
-```
-
-**4. Roma vs Sp Lisbon — 小于 2.5 球**
-
-```
-20261208-CL-Roma-SpLisbon-U25
-```
-
-**5. Aston Villa vs Paris SG — 主胜 Aston Villa**
-
-```
-20261208-CL-AstonVilla-ParisSG-H
-```
-
-**6. Napoli vs Club Brugge — 小于 2.5 球**
+**2. Napoli vs Club Brugge — 小于 2.5 球**
 
 ```
 20261208-CL-Napoli-ClubBrugge-U25
 ```
 
-**7. Man United vs RB Leipzig — 小于 2.5 球**
+**3. Man United vs RB Leipzig — 小于 2.5 球**
 
 ```
 20261208-CL-ManUnited-RBLeipzig-U25
 ```
 
-**8. Barcelona vs Man City — 客胜 Man City**
+**4. Barcelona vs Man City — 客胜 Man City**
 
 ```
 20261208-CL-Barcelona-ManCity-A
+```
+
+**5. Solihull vs Worthing — 客胜 Worthing**
+
+```
+20261208-EC-Solihull-Worthing-A
+```
+
+**6. Betis vs Como — 主胜 Betis**
+
+```
+20261209-CL-Betis-Como-H
+```
+
+**7. Liverpool vs Porto — 小于 2.5 球**
+
+```
+20261209-CL-Liverpool-Porto-U25
+```
+
+**8. Castellon vs Eibar — 小于 2.5 球**
+
+```
+20261209-SP2-Castellon-Eibar-U25
+```
+
+**9. Stuttgart vs Lille — 客胜 Lille**
+
+```
+20261209-CL-Stuttgart-Lille-A
 ```
 
 ## 怎么用
@@ -86,14 +93,15 @@ record-bet 和 record-close 表单要填这个（点代码块右上角可直接�
 <details><summary>用终端的话</summary>
 
 ```bash
-python -m src.ledger add 20261207-I1-Venezia-Sassuolo-A --odds <Tipico赔率> --stake 1.00
-python -m src.ledger add 20261207-I1-Fiorentina-Cagliari-A --odds <Tipico赔率> --stake 1.00
-python -m src.ledger add 20261207-SP2-Cordoba-LasPalmas-A --odds <Tipico赔率> --stake 1.00
-python -m src.ledger add 20261208-CL-Roma-SpLisbon-U25 --odds <Tipico赔率> --stake 1.00
-python -m src.ledger add 20261208-CL-AstonVilla-ParisSG-H --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261208-CL-Roma-SpLisbon-A --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261208-CL-Napoli-ClubBrugge-U25 --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261208-CL-ManUnited-RBLeipzig-U25 --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261208-CL-Barcelona-ManCity-A --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261208-EC-Solihull-Worthing-A --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261209-CL-Betis-Como-H --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261209-CL-Liverpool-Porto-U25 --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261209-SP2-Castellon-Eibar-U25 --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261209-CL-Stuttgart-Lille-A --odds <Tipico赔率> --stake 1.00
 ```
 
 </details>
@@ -109,39 +117,44 @@ python -m src.ledger add 20261208-CL-Barcelona-ManCity-A --odds <Tipico赔率> -
 
 | 比赛 | 组合 | 公平赔率 | **最低赔率** | 相乘会误算成 |
 |---|---|---|---|---|
-| Venezia vs Sassuolo | 客胜 Sassuolo + 大于 2.5 球 | 4.66 | **4.80** | 5.71 |
-| Venezia vs Sassuolo | 平局 + 小于 2.5 球 | 4.94 | **5.09** | 7.45 |
-| Venezia vs Sassuolo | 客胜 Sassuolo + 小于 2.5 球 | 7.58 | **7.81** | 5.84 |
-| Fiorentina vs Cagliari | 主胜 Fiorentina + 小于 2.5 球 | 4.87 | **5.01** | 3.90 |
-| Fiorentina vs Cagliari | 平局 + 小于 2.5 球 | 5.45 | **5.62** | 8.44 |
-| Fiorentina vs Cagliari | 客胜 Cagliari + 大于 2.5 球 | 7.83 | **8.07** | 8.78 |
-| Fiorentina vs Cagliari | 客胜 Cagliari + 小于 2.5 球 | 10.92 | **11.25** | 9.49 |
-| Cordoba vs Las Palmas | 客胜 Las Palmas + 大于 2.5 球 | 5.39 | **5.55** | 5.98 |
-| Cordoba vs Las Palmas | 平局 + 小于 2.5 球 | 6.85 | **7.05** | 11.15 |
-| Cordoba vs Las Palmas | 客胜 Las Palmas + 小于 2.5 球 | 11.96 | **12.32** | 9.79 |
-| Roma vs Sp Lisbon | 客胜 Sp Lisbon + 大于 2.5 球 | 7.06 | **7.27** | 7.79 |
-| Roma vs Sp Lisbon | 平局 + 小于 2.5 球 | 7.26 | **7.48** | 12.56 |
-| Roma vs Sp Lisbon | 客胜 Sp Lisbon + 小于 2.5 球 | 15.78 | **16.26** | 13.06 |
-| Aston Villa vs Paris SG | 主胜 Aston Villa + 大于 2.5 球 | 4.81 | **4.95** | 5.36 |
-| Aston Villa vs Paris SG | 平局 + 小于 2.5 球 | 6.76 | **6.96** | 11.49 |
-| Aston Villa vs Paris SG | 客胜 Paris SG + 小于 2.5 球 | 7.72 | **7.95** | 5.92 |
-| Aston Villa vs Paris SG | 主胜 Aston Villa + 小于 2.5 球 | 11.91 | **12.27** | 9.47 |
-| Barcelona vs Man City | 客胜 Man City + 大于 2.5 球 | 3.86 | **3.97** | 4.21 |
-| Barcelona vs Man City | 平局 + 小于 2.5 球 | 9.02 | **9.29** | 16.69 |
-| Barcelona vs Man City | 客胜 Man City + 小于 2.5 球 | 15.12 | **15.57** | 11.37 |
-| Napoli vs Club Brugge | 平局 + 小于 2.5 球 | 6.87 | **7.08** | 12.06 |
-| Napoli vs Club Brugge | 主胜 Napoli + 小于 2.5 球 | 7.12 | **7.33** | 5.26 |
-| Napoli vs Club Brugge | 客胜 Club Brugge + 小于 2.5 球 | 13.40 | **13.80** | 11.41 |
-| Man United vs RB Leipzig | 平局 + 小于 2.5 球 | 7.96 | **8.20** | 14.45 |
-| Man United vs RB Leipzig | 主胜 Man United + 小于 2.5 球 | 9.22 | **9.49** | 6.75 |
-| Man United vs RB Leipzig | 客胜 RB Leipzig + 小于 2.5 球 | 14.50 | **14.94** | 11.67 |
+| Solihull vs Worthing | 客胜 Worthing + 大于 2.5 球 | 3.43 | **3.53** | 3.88 |
+| Solihull vs Worthing | 平局 + 大于 2.5 球 | 9.84 | **10.13** | 6.43 |
+| Solihull vs Worthing | 客胜 Worthing + 小于 2.5 球 | 9.90 | **10.20** | 7.41 |
+| Castellon vs Eibar | 主胜 Castellon + 小于 2.5 球 | 4.74 | **4.88** | 3.74 |
+| Castellon vs Eibar | 平局 + 小于 2.5 球 | 5.52 | **5.68** | 8.72 |
+| Castellon vs Eibar | 客胜 Eibar + 小于 2.5 球 | 11.45 | **11.80** | 10.25 |
+| Roma vs Sp Lisbon | 客胜 Sp Lisbon + 大于 2.5 球 | 6.42 | **6.62** | 7.10 |
+| Roma vs Sp Lisbon | 主胜 Roma + 小于 2.5 球 | 6.45 | **6.64** | 5.00 |
+| Roma vs Sp Lisbon | 平局 + 小于 2.5 球 | 7.20 | **7.41** | 12.59 |
+| Roma vs Sp Lisbon | 客胜 Sp Lisbon + 小于 2.5 球 | 15.69 | **16.16** | 12.74 |
+| Barcelona vs Man City | 客胜 Man City + 大于 2.5 球 | 3.88 | **4.00** | 4.27 |
+| Barcelona vs Man City | 平局 + 小于 2.5 球 | 8.36 | **8.61** | 15.13 |
+| Barcelona vs Man City | 客胜 Man City + 小于 2.5 球 | 13.85 | **14.27** | 10.47 |
+| Napoli vs Club Brugge | 平局 + 小于 2.5 球 | 7.23 | **7.44** | 13.07 |
+| Napoli vs Club Brugge | 主胜 Napoli + 小于 2.5 球 | 8.40 | **8.65** | 6.01 |
+| Napoli vs Club Brugge | 客胜 Club Brugge + 小于 2.5 球 | 14.44 | **14.87** | 11.94 |
+| Man United vs RB Leipzig | 平局 + 小于 2.5 球 | 8.16 | **8.40** | 14.99 |
+| Man United vs RB Leipzig | 主胜 Man United + 小于 2.5 球 | 10.16 | **10.47** | 7.29 |
+| Man United vs RB Leipzig | 客胜 RB Leipzig + 小于 2.5 球 | 15.03 | **15.48** | 11.96 |
+| Betis vs Como | 主胜 Betis + 大于 2.5 球 | 3.48 | **3.59** | 4.11 |
+| Betis vs Como | 平局 + 小于 2.5 球 | 5.90 | **6.08** | 9.74 |
+| Betis vs Como | 主胜 Betis + 小于 2.5 球 | 7.96 | **8.20** | 5.90 |
+| Stuttgart vs Lille | 客胜 Lille + 大于 2.5 球 | 5.19 | **5.35** | 5.87 |
+| Stuttgart vs Lille | 平局 + 小于 2.5 球 | 6.16 | **6.34** | 10.23 |
+| Stuttgart vs Lille | 主胜 Stuttgart + 小于 2.5 球 | 6.87 | **7.08** | 5.32 |
+| Stuttgart vs Lille | 客胜 Lille + 小于 2.5 球 | 11.06 | **11.39** | 8.87 |
+| Liverpool vs Porto | 主胜 Liverpool + 小于 2.5 球 | 5.33 | **5.49** | 4.06 |
+| Liverpool vs Porto | 平局 + 小于 2.5 球 | 6.82 | **7.03** | 12.04 |
+| Liverpool vs Porto | 客胜 Porto + 大于 2.5 球 | 9.51 | **9.80** | 9.98 |
+| Liverpool vs Porto | 客胜 Porto + 小于 2.5 球 | 16.57 | **17.07** | 15.32 |
 
 ## 备注
-- 从 the-odds-api 取到 9 场带赔率的赛程（1X2 锚定 Pinnacle）。
-- 其中 9 场的大小球 2.5 锚定的是软庄——Pinnacle 只挂主盘，欧战常常不是 2.5。
-- the-odds-api 免费额度还剩 496 次（每月 500）。
+- 从 the-odds-api 取到 18 场带赔率的赛程（1X2 锚定 Pinnacle）。
+- 其中 18 场的大小球 2.5 锚定的是软庄——Pinnacle 只挂主盘，欧战常常不是 2.5。
+- the-odds-api 免费额度还剩 490 次（每月 500）。
 - 欧战：已合并 13 场手录赛果（数据源已经收录的重复行自动忽略）。
 - Bayern Munich vs Slavia Praha：球队比赛数不够（门槛 min_team_matches），跳过
+- ŠK Slovan Bratislava vs Shakhtar Donetsk：球队比赛数不够（门槛 min_team_matches），跳过
 
 ---
 开球时间已换算成德国时间（report.kickoff_offset_hours），仍请以 Tipico 显示为准。本报告是模型输出，不保证盈利；只用亏得起的钱。

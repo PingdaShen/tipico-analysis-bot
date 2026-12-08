@@ -199,21 +199,26 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261202-E0-Hull-NottmForest-H,2026-12-02,2026-12-02,E0,Hull,Nott'm Forest,1X2,H,主胜 Hull,3.35,1.0,0.3079,settled,1-1 输,-1.0,4.31,-0.2227,-0.2678,average,single,,
 20261202-SC0-Rangers-DundeeUnited-U25,2026-12-02,2026-12-02,SC0,Rangers,Dundee United,OU25,U25,小于 2.5 球,3.66,1.0,0.2818,settled,3-0 输,-1.0,3.42,0.0702,-0.0032,average,single,,
 20261203-E0-Tottenham-Fulham-A,2026-12-02,2026-12-03,E0,Tottenham,Fulham,1X2,A,客胜 Fulham,4.35,1.0,0.2366,settled,1-1 输,-1.0,4.15,0.0482,-0.0114,average,single,,
-20261205-E0-Bournemouth-Hull-D,2026-12-05,2026-12-05,E0,Bournemouth,Hull,1X2,D,平局,4.6,1.0,0.2238,open,,,,,,,single,,
-20261205-E2-Peterboro-Oxford-A,2026-12-05,2026-12-05,E2,Peterboro,Oxford,1X2,A,客胜 Oxford,2.23,1.0,0.4626,open,,,,,,,single,,
-20261205-I1-Napoli-Lecce-U25,2026-12-05,2026-12-05,I1,Napoli,Lecce,OU25,U25,小于 2.5 球,2.29,1.0,0.4504,open,,,,,,,single,,
-20261205-SC1-Morton-InvernessC-H,2026-12-05,2026-12-05,SC1,Morton,Inverness C,1X2,H,主胜 Morton,4.44,1.0,0.2318,open,,,,,,,single,,
-20261205-SP2-Sabadell-Eibar-U25,2026-12-05,2026-12-05,SP2,Sabadell,Eibar,OU25,U25,小于 2.5 球,1.58,1.0,0.6499,open,,,,,,,single,,
-20261206-D1-Schalke04-Dortmund-U25,2026-12-05,2026-12-06,D1,Schalke 04,Dortmund,OU25,U25,小于 2.5 球,2.21,1.0,0.4656,open,,,,,,,single,,
-20261206-N1-Heerenveen-Cambuur-A,2026-12-05,2026-12-06,N1,Heerenveen,Cambuur,1X2,A,客胜 Cambuur,4.7,1.0,0.219,open,,,,,,,single,,
-20261206-G1-Kalamata-Levadeiakos-O25,2026-12-05,2026-12-06,G1,Kalamata,Levadeiakos,OU25,O25,大于 2.5 球,2.06,1.0,0.4988,open,,,,,,,single,,
-20261206-I1-Milan-Parma-U25,2026-12-05,2026-12-06,I1,Milan,Parma,OU25,U25,小于 2.5 球,2.38,1.0,0.4329,open,,,,,,,single,,
-20261206-SP1-AthBilbao-RealMadrid-U25,2026-12-05,2026-12-06,SP1,Ath Bilbao,Real Madrid,OU25,U25,小于 2.5 球,2.58,1.0,0.3991,open,,,,,,,single,,
-20261207-I1-Venezia-Sassuolo-A,2026-12-06,2026-12-07,I1,Venezia,Sassuolo,1X2,A,客胜 Sassuolo,2.97,1.0,0.3465,open,,,,,,,single,,
-20261207-I1-Fiorentina-Cagliari-A,2026-12-06,2026-12-07,I1,Fiorentina,Cagliari,1X2,A,客胜 Cagliari,4.7,1.0,0.2193,open,,,,,,,single,,
-20261207-SP2-Cordoba-LasPalmas-A,2026-12-06,2026-12-07,SP2,Cordoba,Las Palmas,1X2,A,客胜 Las Palmas,3.83,1.0,0.2693,open,,,,,,,single,,
+20261205-E0-Bournemouth-Hull-D,2026-12-05,2026-12-05,E0,Bournemouth,Hull,1X2,D,平局,4.6,1.0,0.2238,settled,0-2 输,-1.0,4.97,-0.0744,-0.1304,average,single,,
+20261205-E2-Peterboro-Oxford-A,2026-12-05,2026-12-05,E2,Peterboro,Oxford,1X2,A,客胜 Oxford,2.23,1.0,0.4626,settled,1-1 输,-1.0,2.38,-0.063,-0.1285,average,single,,
+20261205-I1-Napoli-Lecce-U25,2026-12-05,2026-12-05,I1,Napoli,Lecce,OU25,U25,小于 2.5 球,2.29,1.0,0.4504,settled,0-1 赢,1.29,2.48,-0.0766,-0.1369,average,single,,
+20261205-SC1-Morton-InvernessC-H,2026-12-05,2026-12-05,SC1,Morton,Inverness C,1X2,H,主胜 Morton,4.44,1.0,0.2318,settled,1-2 输,-1.0,4.4,0.0091,-0.0839,average,single,,
+20261205-SP2-Sabadell-Eibar-U25,2026-12-05,2026-12-05,SP2,Sabadell,Eibar,OU25,U25,小于 2.5 球,1.58,1.0,0.6499,settled,0-0 赢,0.58,1.59,-0.0063,-0.0776,average,single,,
+20261206-D1-Schalke04-Dortmund-U25,2026-12-05,2026-12-06,D1,Schalke 04,Dortmund,OU25,U25,小于 2.5 球,2.21,1.0,0.4656,settled,0-1 赢,1.21,2.22,-0.0045,-0.0677,average,single,,
+20261206-N1-Heerenveen-Cambuur-A,2026-12-05,2026-12-06,N1,Heerenveen,Cambuur,1X2,A,客胜 Cambuur,4.7,1.0,0.219,settled,2-1 输,-1.0,4.45,0.0562,-0.0141,average,single,,
+20261206-G1-Kalamata-Levadeiakos-O25,2026-12-05,2026-12-06,G1,Kalamata,Levadeiakos,OU25,O25,大于 2.5 球,2.06,1.0,0.4988,settled,3-1 赢,1.06,2.24,-0.0804,-0.148,average,single,,
+20261206-I1-Milan-Parma-U25,2026-12-05,2026-12-06,I1,Milan,Parma,OU25,U25,小于 2.5 球,2.38,1.0,0.4329,settled,1-0 赢,1.38,2.23,0.0673,0.0015,average,single,,
+20261206-SP1-AthBilbao-RealMadrid-U25,2026-12-05,2026-12-06,SP1,Ath Bilbao,Real Madrid,OU25,U25,小于 2.5 球,2.58,1.0,0.3991,settled,1-1 赢,1.58,2.6,-0.0077,-0.0722,average,single,,
+20261207-I1-Venezia-Sassuolo-A,2026-12-06,2026-12-07,I1,Venezia,Sassuolo,1X2,A,客胜 Sassuolo,2.97,1.0,0.3465,settled,2-1 输,-1.0,3.19,-0.069,-0.1235,average,single,,
+20261207-I1-Fiorentina-Cagliari-A,2026-12-06,2026-12-07,I1,Fiorentina,Cagliari,1X2,A,客胜 Cagliari,4.7,1.0,0.2193,settled,3-1 输,-1.0,4.91,-0.0428,-0.0993,average,single,,
+20261207-SP2-Cordoba-LasPalmas-A,2026-12-06,2026-12-07,SP2,Cordoba,Las Palmas,1X2,A,客胜 Las Palmas,3.83,1.0,0.2693,settled,4-1 输,-1.0,4.27,-0.103,-0.1778,average,single,,
 20261208-CL-Roma-SpLisbon-U25,2026-12-07,2026-12-08,CL,Roma,Sp Lisbon,OU25,U25,小于 2.5 球,2.76,1.0,0.3735,open,,,,,,,single,,2026-12-08 20:00:00
 20261208-CL-AstonVilla-ParisSG-H,2026-12-07,2026-12-08,CL,Aston Villa,Paris SG,1X2,H,主胜 Aston Villa,3.53,1.0,0.292,open,,,,,,,single,,2026-12-08 20:00:00
 20261208-CL-Napoli-ClubBrugge-U25,2026-12-07,2026-12-08,CL,Napoli,Club Brugge,OU25,U25,小于 2.5 球,2.86,1.0,0.3606,open,,,,,,,single,,2026-12-08 20:00:00
 20261208-CL-ManUnited-RBLeipzig-U25,2026-12-07,2026-12-08,CL,Man United,RB Leipzig,OU25,U25,小于 2.5 球,3.4,1.0,0.3031,open,,,,,,,single,,2026-12-08 20:00:00
 20261208-CL-Barcelona-ManCity-A,2026-12-07,2026-12-08,CL,Barcelona,Man City,1X2,A,客胜 Man City,3.17,1.0,0.3254,open,,,,,,,single,,2026-12-08 20:00:00
+20261208-EC-Solihull-Worthing-A,2026-12-08,2026-12-08,EC,Solihull,Worthing,1X2,A,客胜 Worthing,2.62,1.0,0.3926,open,,,,,,,single,,
+20261209-CL-Betis-Como-H,2026-12-08,2026-12-09,CL,Betis,Como,1X2,H,主胜 Betis,2.49,1.0,0.4129,open,,,,,,,single,,2026-12-09 17:45:00
+20261209-CL-Liverpool-Porto-U25,2026-12-08,2026-12-09,CL,Liverpool,Porto,OU25,U25,小于 2.5 球,2.61,1.0,0.3946,open,,,,,,,single,,2026-12-09 20:00:00
+20261209-SP2-Castellon-Eibar-U25,2026-12-08,2026-12-09,SP2,Castellon,Eibar,OU25,U25,小于 2.5 球,2.15,1.0,0.4797,open,,,,,,,single,,
+20261209-CL-Stuttgart-Lille-A,2026-12-08,2026-12-09,CL,Stuttgart,Lille,1X2,A,客胜 Lille,3.64,1.0,0.283,open,,,,,,,single,,2026-12-09 20:00:00
