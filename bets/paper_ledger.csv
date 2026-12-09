@@ -222,3 +222,10 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261209-CL-Liverpool-Porto-U25,2026-12-08,2026-12-09,CL,Liverpool,Porto,OU25,U25,小于 2.5 球,2.61,1.0,0.3946,open,,,,,,,single,,2026-12-09 20:00:00
 20261209-SP2-Castellon-Eibar-U25,2026-12-08,2026-12-09,SP2,Castellon,Eibar,OU25,U25,小于 2.5 球,2.15,1.0,0.4797,open,,,,,,,single,,
 20261209-CL-Stuttgart-Lille-A,2026-12-08,2026-12-09,CL,Stuttgart,Lille,1X2,A,客胜 Lille,3.64,1.0,0.283,open,,,,,,,single,,2026-12-09 20:00:00
+20261209-CL-PSVEindhoven-AthMadrid-H,2026-12-09,2026-12-09,CL,PSV Eindhoven,Ath Madrid,1X2,H,主胜 PSV Eindhoven,3.68,1.0,0.2796,open,,,,,,,single,,2026-12-09 20:00:00
+20261209-CL-Arsenal-RealMadrid-H,2026-12-09,2026-12-09,CL,Arsenal,Real Madrid,1X2,H,主胜 Arsenal,2.2,1.0,0.4677,open,,,,,,,single,,2026-12-09 20:00:00
+20261210-E2-Leicester-SheffieldWeds-A,2026-12-09,2026-12-10,E2,Leicester,Sheffield Weds,1X2,A,客胜 Sheffield Weds,3.92,1.0,0.263,open,,,,,,,single,,
+20261210-UECL-Thun-Gent-H,2026-12-09,2026-12-10,UECL,Thun,Gent,1X2,H,主胜 Thun,3.43,1.0,0.3001,open,,,,,,,single,,2026-12-10 20:00:00
+20261210-UECL-Hearts-BoracBanjaLuka-U25,2026-12-09,2026-12-10,UECL,Hearts,Borac Banja Luka,OU25,U25,小于 2.5 球,2.4,1.0,0.4294,open,,,,,,,single,,2026-12-10 20:00:00
+20261210-UECL-Brann-SpBraga-H,2026-12-09,2026-12-10,UECL,Brann,Sp Braga,1X2,H,主胜 Brann,3.93,1.0,0.2619,open,,,,,,,single,,2026-12-10 17:45:00
+20261210-EL-Bournemouth-ViktoriaPlze-U25,2026-12-09,2026-12-10,EL,Bournemouth,Viktoria Plzeň,OU25,U25,小于 2.5 球,3.0,1.0,0.3433,open,,,,,,,single,,2026-12-10 20:00:00
