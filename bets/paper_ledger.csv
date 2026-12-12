@@ -242,3 +242,8 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261212-E2-Burton-Reading-H,2026-12-11,2026-12-12,E2,Burton,Reading,1X2,H,主胜 Burton,4.39,1.0,0.2349,open,,,,,,,single,,
 20261212-E3-Exeter-Rochdale-U25,2026-12-11,2026-12-12,E3,Exeter,Rochdale,OU25,U25,小于 2.5 球,1.75,1.0,0.5901,open,,,,,,,single,,
 20261212-SC3-Stranraer-Forfar-U25,2026-12-11,2026-12-12,SC3,Stranraer,Forfar,OU25,U25,小于 2.5 球,2.2,1.0,0.4685,open,,,,,,,single,,
+20261213-I1-Parma-Fiorentina-H,2026-12-12,2026-12-13,I1,Parma,Fiorentina,1X2,H,主胜 Parma,4.97,1.0,0.2073,open,,,,,,,single,,
+20261213-SP1-RealMadrid-Osasuna-U25,2026-12-12,2026-12-13,SP1,Real Madrid,Osasuna,OU25,U25,小于 2.5 球,3.39,1.0,0.3034,open,,,,,,,single,,
+20261213-T1-Kocaelispor-Genclerbirligi-U25,2026-12-12,2026-12-13,T1,Kocaelispor,Genclerbirligi,OU25,U25,小于 2.5 球,1.8,1.0,0.5728,open,,,,,,,single,,
+20261213-I2-Sudtirol-Verona-H,2026-12-12,2026-12-13,I2,Sudtirol,Verona,1X2,H,主胜 Sudtirol,3.61,1.0,0.2851,open,,,,,,,single,,
+20261213-D2-Osnabruck-StPauli-U25,2026-12-12,2026-12-13,D2,Osnabruck,St Pauli,OU25,U25,小于 2.5 球,1.97,1.0,0.5241,open,,,,,,,single,,
