@@ -249,3 +249,8 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261213-D2-Osnabruck-StPauli-U25,2026-12-12,2026-12-13,D2,Osnabruck,St Pauli,OU25,U25,小于 2.5 球,1.97,1.0,0.5241,settled,0-0 赢,0.97,2.01,-0.0199,-0.0916,average,single,,
 20261214-E0-Hull-Tottenham-H,2026-12-13,2026-12-14,E0,Hull,Tottenham,1X2,H,主胜 Hull,3.42,1.0,0.3011,settled,2-0 赢,2.42,4.47,-0.2349,-0.2783,average,single,,
 20261214-F2-Sochaux-Montpellier-U25,2026-12-13,2026-12-14,F2,Sochaux,Montpellier,OU25,U25,小于 2.5 球,1.73,1.0,0.5965,settled,0-0 赢,0.73,1.67,0.0359,-0.0425,average,single,,
+20261217-UECL-Twente-FKKairat-U25,2026-12-16,2026-12-17,UECL,Twente,FK Kairat,OU25,U25,小于 2.5 球,2.78,1.0,0.3707,open,,,,,,,single,,2026-12-17 20:00:00
+20261217-UECL-Nordsjaelland-KuPS-U25,2026-12-16,2026-12-17,UECL,Nordsjaelland,KuPS,OU25,U25,小于 2.5 球,2.95,1.0,0.3489,open,,,,,,,single,,2026-12-17 20:00:00
+20261217-UECL-Atalanta-Mjallby-U25,2026-12-16,2026-12-17,UECL,Atalanta,Mjallby,OU25,U25,小于 2.5 球,3.02,1.0,0.3413,open,,,,,,,single,,2026-12-17 20:00:00
+20261217-UECL-Ajax-Getafe-U25,2026-12-16,2026-12-17,UECL,Ajax,Getafe,OU25,U25,小于 2.5 球,2.27,1.0,0.4536,open,,,,,,,single,,2026-12-17 20:00:00
+20261217-UECL-Gent-Brann-A,2026-12-16,2026-12-17,UECL,Gent,Brann,1X2,A,客胜 Brann,4.37,1.0,0.2359,open,,,,,,,single,,2026-12-17 20:00:00
