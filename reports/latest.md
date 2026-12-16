@@ -10,10 +10,10 @@
 
 | # | 比赛 | 赛事 | 日期 | 选项 | 公平赔率 | **Tipico 最低赔率** | 可得赔率 | 注额 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Twente vs FK Kairat | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.70 | **2.78** | 3.25* | €1.00 |
-| 2 | Nordsjaelland vs KuPS | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.87 | **2.95** | 3.38* | €1.00 |
-| 3 | Atalanta vs Mjallby | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.93 | **3.02** | 3.21* | €1.00 |
-| 4 | Ajax vs Getafe | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.20 | **2.27** | 2.39* | €1.00 |
+| 1 | Twente vs FK Kairat | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.73 | **2.81** | 3.33* | €1.00 |
+| 2 | Nordsjaelland vs KuPS | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.83 | **2.91** | 3.33* | €1.00 |
+| 3 | Ajax vs Getafe | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.23 | **2.30** | 2.44* | €1.00 |
+| 4 | Atalanta vs Mjallby | 欧协联 | 12-17 21:00 | 小于 2.5 球 | 2.92 | **3.01** | 3.17* | €1.00 |
 | 5 | Gent vs Brann | 欧协联 | 12-17 21:00 | 客胜 Brann | 4.24 | **4.37** | 4.56* | €1.00 |
 
 ## 投注 ID
@@ -32,16 +32,16 @@ record-bet 和 record-close 表单要填这个（点代码块右上角可直接�
 20261217-UECL-Nordsjaelland-KuPS-U25
 ```
 
-**3. Atalanta vs Mjallby — 小于 2.5 球**
-
-```
-20261217-UECL-Atalanta-Mjallby-U25
-```
-
-**4. Ajax vs Getafe — 小于 2.5 球**
+**3. Ajax vs Getafe — 小于 2.5 球**
 
 ```
 20261217-UECL-Ajax-Getafe-U25
+```
+
+**4. Atalanta vs Mjallby — 小于 2.5 球**
+
+```
+20261217-UECL-Atalanta-Mjallby-U25
 ```
 
 **5. Gent vs Brann — 客胜 Brann**
@@ -62,8 +62,8 @@ record-bet 和 record-close 表单要填这个（点代码块右上角可直接�
 ```bash
 python -m src.ledger add 20261217-UECL-Twente-FKKairat-U25 --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261217-UECL-Nordsjaelland-KuPS-U25 --odds <Tipico赔率> --stake 1.00
-python -m src.ledger add 20261217-UECL-Atalanta-Mjallby-U25 --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261217-UECL-Ajax-Getafe-U25 --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261217-UECL-Atalanta-Mjallby-U25 --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261217-UECL-Gent-Brann-A --odds <Tipico赔率> --stake 1.00
 ```
 
@@ -80,22 +80,22 @@ python -m src.ledger add 20261217-UECL-Gent-Brann-A --odds <Tipico赔率> --stak
 
 | 比赛 | 组合 | 公平赔率 | **最低赔率** | 相乘会误算成 |
 |---|---|---|---|---|
-| Ajax vs Getafe | 主胜 Ajax + 小于 2.5 球 | 4.68 | **4.82** | 3.65 |
-| Ajax vs Getafe | 平局 + 小于 2.5 球 | 5.85 | **6.02** | 9.73 |
-| Ajax vs Getafe | 客胜 Getafe + 大于 2.5 球 | 9.90 | **10.20** | 10.78 |
-| Ajax vs Getafe | 客胜 Getafe + 小于 2.5 球 | 14.55 | **14.98** | 12.99 |
-| Atalanta vs Mjallby | 主胜 Atalanta + 小于 2.5 球 | 4.97 | **5.12** | 3.89 |
-| Atalanta vs Mjallby | 平局 + 小于 2.5 球 | 9.37 | **9.65** | 19.01 |
-| Atalanta vs Mjallby | 客胜 Mjallby + 大于 2.5 球 | 16.99 | **17.50** | 16.47 |
-| Atalanta vs Mjallby | 客胜 Mjallby + 小于 2.5 球 | 30.00 | **30.89** | 31.79 |
-| Twente vs FK Kairat | 主胜 Twente + 小于 2.5 球 | 4.60 | **4.74** | 3.66 |
-| Twente vs FK Kairat | 平局 + 小于 2.5 球 | 8.58 | **8.84** | 16.65 |
-| Twente vs FK Kairat | 客胜 FK Kairat + 大于 2.5 球 | 15.88 | **16.35** | 15.91 |
-| Twente vs FK Kairat | 客胜 FK Kairat + 小于 2.5 球 | 27.09 | **27.90** | 27.00 |
-| Nordsjaelland vs KuPS | 主胜 Nordsjaelland + 小于 2.5 球 | 4.63 | **4.77** | 3.79 |
-| Nordsjaelland vs KuPS | 平局 + 小于 2.5 球 | 10.14 | **10.44** | 19.87 |
-| Nordsjaelland vs KuPS | 客胜 KuPS + 大于 2.5 球 | 15.28 | **15.74** | 15.42 |
-| Nordsjaelland vs KuPS | 平局 + 大于 2.5 球 | 21.93 | **22.58** | 10.65 |
+| Ajax vs Getafe | 主胜 Ajax + 小于 2.5 球 | 4.66 | **4.80** | 3.64 |
+| Ajax vs Getafe | 平局 + 小于 2.5 球 | 5.99 | **6.17** | 10.04 |
+| Ajax vs Getafe | 客胜 Getafe + 大于 2.5 球 | 10.11 | **10.41** | 10.96 |
+| Ajax vs Getafe | 客胜 Getafe + 小于 2.5 球 | 15.09 | **15.54** | 13.51 |
+| Atalanta vs Mjallby | 主胜 Atalanta + 小于 2.5 球 | 4.92 | **5.07** | 3.86 |
+| Atalanta vs Mjallby | 平局 + 小于 2.5 球 | 9.41 | **9.69** | 19.08 |
+| Atalanta vs Mjallby | 客胜 Mjallby + 大于 2.5 球 | 17.19 | **17.70** | 16.63 |
+| Atalanta vs Mjallby | 平局 + 大于 2.5 球 | 21.40 | **22.04** | 9.94 |
+| Twente vs FK Kairat | 主胜 Twente + 小于 2.5 球 | 4.60 | **4.73** | 3.66 |
+| Twente vs FK Kairat | 平局 + 小于 2.5 球 | 8.81 | **9.08** | 17.24 |
+| Twente vs FK Kairat | 客胜 FK Kairat + 大于 2.5 球 | 16.42 | **16.91** | 16.41 |
+| Twente vs FK Kairat | 客胜 FK Kairat + 小于 2.5 球 | 28.35 | **29.20** | 28.38 |
+| Nordsjaelland vs KuPS | 主胜 Nordsjaelland + 小于 2.5 球 | 4.54 | **4.67** | 3.73 |
+| Nordsjaelland vs KuPS | 平局 + 小于 2.5 球 | 10.13 | **10.43** | 19.74 |
+| Nordsjaelland vs KuPS | 客胜 KuPS + 大于 2.5 球 | 15.63 | **16.10** | 15.75 |
+| Nordsjaelland vs KuPS | 平局 + 大于 2.5 球 | 22.42 | **23.09** | 10.79 |
 | Gent vs Brann | 客胜 Brann + 大于 2.5 球 | 6.31 | **6.50** | 6.99 |
 | Gent vs Brann | 平局 + 小于 2.5 球 | 6.54 | **6.73** | 10.96 |
 | Gent vs Brann | 客胜 Brann + 小于 2.5 球 | 12.91 | **13.30** | 10.79 |
@@ -103,7 +103,7 @@ python -m src.ledger add 20261217-UECL-Gent-Brann-A --odds <Tipico赔率> --stak
 ## 备注
 - 从 the-odds-api 取到 18 场带赔率的赛程（1X2 锚定 Pinnacle）。
 - 其中 17 场的大小球 2.5 锚定的是软庄——Pinnacle 只挂主盘，欧战常常不是 2.5。
-- the-odds-api 免费额度还剩 470 次（每月 500）。
+- the-odds-api 免费额度还剩 468 次（每月 500）。
 - 欧战：已合并 13 场手录赛果（数据源已经收录的重复行自动忽略）。
 - Inter Club d'Escaldes vs Aarhus：球队比赛数不够（门槛 min_team_matches），跳过
 - 手填赛程里的球队「FK Jablonec」模型不认识，可能是「Boulogne」，这场跳过。
