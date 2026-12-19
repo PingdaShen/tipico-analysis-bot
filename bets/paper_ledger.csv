@@ -254,3 +254,13 @@ id,created,date,div,home,away,market,outcome,label,odds,stake,p_final,status,res
 20261217-UECL-Atalanta-Mjallby-U25,2026-12-16,2026-12-17,UECL,Atalanta,Mjallby,OU25,U25,小于 2.5 球,3.02,1.0,0.3413,open,,,,,,,single,,2026-12-17 20:00:00
 20261217-UECL-Ajax-Getafe-U25,2026-12-16,2026-12-17,UECL,Ajax,Getafe,OU25,U25,小于 2.5 球,2.27,1.0,0.4536,open,,,,,,,single,,2026-12-17 20:00:00
 20261217-UECL-Gent-Brann-A,2026-12-16,2026-12-17,UECL,Gent,Brann,1X2,A,客胜 Brann,4.37,1.0,0.2359,open,,,,,,,single,,2026-12-17 20:00:00
+20261219-E0-ManCity-Hull-U25,2026-12-19,2026-12-19,E0,Man City,Hull,OU25,U25,小于 2.5 球,2.57,1.0,0.4001,open,,,,,,,single,,
+20261219-SC1-Stenhousemuir-InvernessC-H,2026-12-19,2026-12-19,SC1,Stenhousemuir,Inverness C,1X2,H,主胜 Stenhousemuir,4.74,1.0,0.2175,open,,,,,,,single,,
+20261219-E3-Northampton-Exeter-D,2026-12-19,2026-12-19,E3,Northampton,Exeter,1X2,D,平局,2.91,1.0,0.3545,open,,,,,,,single,,
+20261219-D1-Augsburg-Paderborn-U25,2026-12-19,2026-12-19,D1,Augsburg,Paderborn,OU25,U25,小于 2.5 球,2.99,1.0,0.3443,open,,,,,,,single,,
+20261219-SC0-StMirren-Falkirk-A,2026-12-19,2026-12-19,SC0,St Mirren,Falkirk,1X2,A,客胜 Falkirk,2.92,1.0,0.3526,open,,,,,,,single,,
+20261220-SC0-Rangers-Hearts-A,2026-12-19,2026-12-20,SC0,Rangers,Hearts,1X2,A,客胜 Hearts,4.56,1.0,0.2257,open,,,,,,,single,,
+20261220-I1-Atalanta-Napoli-U25,2026-12-19,2026-12-20,I1,Atalanta,Napoli,OU25,U25,小于 2.5 球,2.5,1.0,0.4127,open,,,,,,,single,,
+20261220-D1-Schalke04-Mgladbach-U25,2026-12-19,2026-12-20,D1,Schalke 04,M'gladbach,OU25,U25,小于 2.5 球,2.17,1.0,0.4749,open,,,,,,,single,,
+20261220-G1-Olympiakos-Panetolikos-U25,2026-12-19,2026-12-20,G1,Olympiakos,Panetolikos,OU25,U25,小于 2.5 球,2.63,1.0,0.3921,open,,,,,,,single,,
+20261220-SP1-LaCoruna-RealMadrid-U25,2026-12-19,2026-12-20,SP1,La Coruna,Real Madrid,OU25,U25,小于 2.5 球,3.06,1.0,0.3369,open,,,,,,,single,,
