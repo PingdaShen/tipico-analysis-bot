@@ -1,0 +1,2 @@
+pick_id,div,date,time,home,away,market,outcome,label,p_model,p_market,p_final,market_source,price_source,kickoff_utc,fair_odds,min_odds,best_odds,avg_odds,edge_best,stake,is_candidate,naive_odds,league,manual
+20261221-T1-Trabzonspor-Kocaelispor-U25,T1,2026-12-21,18:00,Trabzonspor,Kocaelispor,OU25,U25,小于 2.5 球,0.6535232719497943,0.40519480519480516,0.47969334522130186,average,market_avg,,2.084665151105358,2.147205105638519,2.29,2.29,0.09849776055678117,1.0,True,,土超,False
