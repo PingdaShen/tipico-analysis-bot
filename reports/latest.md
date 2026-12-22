@@ -1,21 +1,21 @@
-# 投注建议 · 2026-12-21
+# 投注建议 · 2026-12-22
 
-覆盖 12-21 至 12-22 开赛的比赛 · 本金 €10 · 最低赔率 1.50 · 最低优势 3% · 分析了 6 场比赛
+覆盖 12-22 至 12-23 开赛的比赛 · 本金 €10 · 最低赔率 1.50 · 最低优势 3% · 分析了 10 场比赛
 
 ## 联赛
 
 | # | 比赛 | 赛事 | 日期 | 选项 | 公平赔率 | **Tipico 最低赔率** | 可得赔率 | 注额 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Trabzonspor vs Kocaelispor | 土超 | 12-21 18:00 | 小于 2.5 球 | 2.08 | **2.15** | 2.29* | €1.00 |
+| 1 | Olympiakos vs AEK | 希超 | 12-23 19:00 | 小于 2.5 球 | 1.77 | **1.82** | 1.89* | €1.00 |
 
 ## 投注 ID
 
 record-bet 表单要填这个（点代码块右上角可直接复制）：
 
-**1. Trabzonspor vs Kocaelispor — 小于 2.5 球**
+**1. Olympiakos vs AEK — 小于 2.5 球**
 
 ```
-20261221-T1-Trabzonspor-Kocaelispor-U25
+20261223-G1-Olympiakos-AEK-U25
 ```
 
 ## 怎么用
@@ -27,7 +27,7 @@ record-bet 表单要填这个（点代码块右上角可直接复制）：
 <details><summary>用终端的话</summary>
 
 ```bash
-python -m src.ledger add 20261221-T1-Trabzonspor-Kocaelispor-U25 --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261223-G1-Olympiakos-AEK-U25 --odds <Tipico赔率> --stake 1.00
 ```
 
 </details>
@@ -43,9 +43,9 @@ python -m src.ledger add 20261221-T1-Trabzonspor-Kocaelispor-U25 --odds <Tipico�
 
 | 比赛 | 组合 | 公平赔率 | **最低赔率** | 相乘会误算成 |
 |---|---|---|---|---|
-| Trabzonspor vs Kocaelispor | 主胜 Trabzonspor + 小于 2.5 球 | 4.46 | **4.59** | 3.40 |
-| Trabzonspor vs Kocaelispor | 平局 + 小于 2.5 球 | 5.37 | **5.53** | 9.07 |
-| Trabzonspor vs Kocaelispor | 客胜 Kocaelispor + 小于 2.5 球 | 14.49 | **14.92** | 13.30 |
+| Olympiakos vs AEK | 平局 + 小于 2.5 球 | 3.96 | **4.08** | 5.99 |
+| Olympiakos vs AEK | 主胜 Olympiakos + 小于 2.5 球 | 4.88 | **5.03** | 3.76 |
+| Olympiakos vs AEK | 客胜 AEK + 小于 2.5 球 | 9.19 | **9.47** | 7.50 |
 
 ---
 开球时间已换算成德国时间（report.kickoff_offset_hours），仍请以 Tipico 显示为准。本报告是模型输出，不保证盈利；只用亏得起的钱。
