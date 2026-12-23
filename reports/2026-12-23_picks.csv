@@ -1,0 +1,2 @@
+pick_id,div,date,time,home,away,market,outcome,label,p_model,p_market,p_final,market_source,price_source,kickoff_utc,fair_odds,min_odds,best_odds,avg_odds,edge_best,stake,is_candidate,naive_odds,league,manual
+20261223-G1-Olympiakos-AEK-U25,G1,2026-12-23,19:00,Olympiakos,AEK,OU25,U25,小于 2.5 球,0.7428439004058027,0.4905660377358491,0.5662493965368351,average,market_avg,,1.7660062970768198,1.8189864859891245,1.89,1.89,0.07021135945461832,1.0,True,,希超,False
