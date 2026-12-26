@@ -1,6 +1,6 @@
-# 投注建议 · 2026-12-25
+# 投注建议 · 2026-12-26
 
-覆盖 12-25 至 12-26 开赛的比赛 · 本金 €10 · 最低赔率 1.50 · 最低优势 3% · 分析了 75 场比赛
+覆盖 12-26 至 12-27 开赛的比赛 · 本金 €10 · 最低赔率 1.50 · 最低优势 3% · 分析了 93 场比赛
 
 ## 联赛
 
@@ -11,6 +11,7 @@
 | 3 | Standard vs St. Gilloise | 比甲 | 12-26 20:45 | 小于 2.5 球 | 2.06 | **2.12** | 2.22* | €1.00 |
 | 4 | Shrewsbury vs Swindon | 英乙 | 12-26 16:00 | 客胜 Swindon | 3.20 | **3.30** | 3.44* | €1.00 |
 | 5 | Leicester vs AFC Wimbledon | 英甲 | 12-26 16:00 | 小于 2.5 球 | 2.58 | **2.65** | 2.70* | €1.00 |
+| 6 | Genk vs Lommel SK | 比甲 | 12-27 16:00 | 小于 2.5 球 | 2.72 | **2.80** | 2.87* | €1.00 |
 
 ## 投注 ID
 
@@ -46,6 +47,12 @@ record-bet 表单要填这个（点代码块右上角可直接复制）：
 20261226-E2-Leicester-AFCWimbledon-U25
 ```
 
+**6. Genk vs Lommel SK — 小于 2.5 球**
+
+```
+20261227-B1-Genk-LommelSK-U25
+```
+
 ## 怎么用
 
 1. 在 Tipico App 里找到比赛和对应选项。
@@ -60,6 +67,7 @@ python -m src.ledger add 20261226-SC0-Celtic-Motherwell-U25 --odds <Tipico赔率
 python -m src.ledger add 20261226-B1-Standard-StGilloise-U25 --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261226-E3-Shrewsbury-Swindon-A --odds <Tipico赔率> --stake 1.00
 python -m src.ledger add 20261226-E2-Leicester-AFCWimbledon-U25 --odds <Tipico赔率> --stake 1.00
+python -m src.ledger add 20261227-B1-Genk-LommelSK-U25 --odds <Tipico赔率> --stake 1.00
 ```
 
 </details>
@@ -78,6 +86,10 @@ python -m src.ledger add 20261226-E2-Leicester-AFCWimbledon-U25 --odds <Tipico�
 | Standard vs St. Gilloise | 客胜 St. Gilloise + 小于 2.5 球 | 4.43 | **4.57** | 3.36 |
 | Standard vs St. Gilloise | 平局 + 小于 2.5 球 | 5.40 | **5.56** | 9.00 |
 | Standard vs St. Gilloise | 主胜 Standard + 小于 2.5 球 | 13.47 | **13.88** | 13.12 |
+| Genk vs Lommel SK | 主胜 Genk + 小于 2.5 球 | 5.45 | **5.62** | 4.24 |
+| Genk vs Lommel SK | 平局 + 小于 2.5 球 | 7.66 | **7.89** | 13.71 |
+| Genk vs Lommel SK | 客胜 Lommel SK + 大于 2.5 球 | 9.40 | **9.69** | 9.85 |
+| Genk vs Lommel SK | 客胜 Lommel SK + 小于 2.5 球 | 18.37 | **18.92** | 16.89 |
 | Hull vs Liverpool | 平局 + 小于 2.5 球 | 5.59 | **5.76** | 9.27 |
 | Hull vs Liverpool | 主胜 Hull + 大于 2.5 球 | 6.42 | **6.61** | 7.61 |
 | Hull vs Liverpool | 主胜 Hull + 小于 2.5 球 | 12.03 | **12.39** | 9.30 |
