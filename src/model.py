@@ -8,6 +8,15 @@ hv is 1 for a normal home game and 0 when the match is played at a neutral
 venue (international tournaments, European finals). Matches carry it in an
 optional boolean "neutral" column; without that column everything is a home
 game, which is how the domestic league models behave.
+
+With sot_weight > 0 the Poisson part is fitted on a blend of goals and shots on
+target (HST/AST) scaled to goals by the window's conversion rate. Goals are a
+noisy measure of how good a side was; shots on target are about five times
+more numerous and far more repeatable. Walk-forward over 22 leagues
+(2024-07 to 2026-12, ~17,600 matches), sot_weight=0.5 cut the model's
+out-of-sample log loss in every period: 1X2 1.0197 -> 1.0174 (2025/26),
+1.0077 -> 1.0017 (2026/27 so far); over/under 0.6942 -> 0.6883 and
+0.6884 -> 0.6789. The low-score correction still uses the real goals.
 """
 from __future__ import annotations
 
@@ -54,10 +63,37 @@ def _home_vector(df: pd.DataFrame) -> np.ndarray:
     return 1.0 - df["neutral"].fillna(False).astype(bool).to_numpy(dtype=float)
 
 
+# Below this share of rows with shot data the blend is skipped for the whole
+# fit: mixing pseudo-goals for some sides with plain goals for others would put
+# them on different footings. EC (National League) has no shot columns at all.
+MIN_SHOT_COVERAGE = 0.8
+
+
+def _shot_blend(df: pd.DataFrame, xg: np.ndarray, yg: np.ndarray, w: np.ndarray,
+                sot_weight: float) -> tuple[np.ndarray, np.ndarray]:
+    """Goals blended with conversion-scaled shots on target, or plain goals."""
+    if sot_weight <= 0 or not {"HST", "AST"} <= set(df.columns):
+        return xg, yg
+    hst = pd.to_numeric(df["HST"], errors="coerce").to_numpy(dtype=float)
+    ast = pd.to_numeric(df["AST"], errors="coerce").to_numpy(dtype=float)
+    ok = np.isfinite(hst) & np.isfinite(ast)
+    if ok.mean() < MIN_SHOT_COVERAGE:
+        return xg, yg
+    shots = (w[ok] * (hst[ok] + ast[ok])).sum()
+    if shots <= 0:
+        return xg, yg
+    k = (w[ok] * (xg[ok] + yg[ok])).sum() / shots
+    x = np.where(ok, (1 - sot_weight) * xg + sot_weight * k * np.nan_to_num(hst), xg)
+    y = np.where(ok, (1 - sot_weight) * yg + sot_weight * k * np.nan_to_num(ast), yg)
+    return x, y
+
+
 class DixonColes:
     def __init__(self, xi: float = 0.0019, ridge: float = 1e-3,
-                 max_goals: int = 10, min_team_matches: int = 8):
+                 max_goals: int = 10, min_team_matches: int = 8,
+                 sot_weight: float = 0.0):
         self.xi = xi
+        self.sot_weight = sot_weight
         self.ridge = ridge
         self.max_goals = max_goals
         self.min_team_matches = min_team_matches
@@ -76,9 +112,10 @@ class DixonColes:
         n = len(names)
         h = df["home"].map(self.teams).to_numpy()
         a = df["away"].map(self.teams).to_numpy()
-        x = df["hg"].to_numpy(dtype=float)
-        y = df["ag"].to_numpy(dtype=float)
+        xg = df["hg"].to_numpy(dtype=float)
+        yg = df["ag"].to_numpy(dtype=float)
         w = np.exp(-self.xi * (ref_date - df["date"]).dt.days.to_numpy(dtype=float))
+        x, y = _shot_blend(df, xg, yg, w, self.sot_weight)
         hv = _home_vector(df)
         self.counts = pd.concat([df["home"], df["away"]]).value_counts().to_dict()
         ridge = self.ridge
@@ -90,7 +127,7 @@ class DixonColes:
             log_l = home * hv + att[h] + dfn[a]
             log_m = att[a] + dfn[h]
             lam, mu = np.exp(log_l), np.exp(log_m)
-            tau, d_l, d_m, d_r = _tau_terms(x, y, lam, mu, rho)
+            tau, d_l, d_m, d_r = _tau_terms(xg, yg, lam, mu, rho)
 
             ll = w * (np.log(tau) + x * log_l - lam + y * log_m - mu)
             g_l = w * (x - lam + d_l / tau)

@@ -36,7 +36,8 @@ from .value import evaluate_combos, evaluate_fixture
 def fit_model(history: pd.DataFrame, cfg: dict, ref_date) -> DixonColes:
     m = cfg["model"]
     return DixonColes(xi=m["xi"], ridge=m["ridge"], max_goals=m["max_goals"],
-                      min_team_matches=m["min_team_matches"]).fit(history, ref_date)
+                      min_team_matches=m["min_team_matches"],
+                      sot_weight=m.get("sot_weight", 0.0)).fit(history, ref_date)
 
 
 def league_history(div: str, cfg: dict, cache: Path, root: Path, today,
@@ -557,6 +558,46 @@ def uefa_fixture_section(cfg: dict, today, upcoming: list[dict] | None, model,
     return lines + [""]
 
 
+def _watch_section(all_df: pd.DataFrame, cfg: dict) -> list[str]:
+    """Outcomes where some book's price already reaches the minimum odds.
+
+    The model adds almost nothing to the market (blend.model_weight), so the
+    one edge left is a price above the consensus fair value. The feed only says
+    some book has it (Max*), not that Tipico does, so these are not candidates
+    and do not go into the paper ledger. Historically, taking the minimum odds
+    on such outcomes would have meant a de-vigged CLV of +1.7% to +4.5% in each
+    of three seasons — but only if Tipico is the book offering the price.
+    """
+    n = cfg["value"].get("watch_rows", 0)
+    if not n or all_df.empty or "max_odds" not in all_df.columns:
+        return []
+    v = cfg["value"]
+    w = all_df[all_df["market"].isin(v["markets"])
+               & ~all_df["is_candidate"].astype(bool)
+               & (all_df["min_odds"] <= v["max_odds"])].copy()
+    w["max_odds"] = pd.to_numeric(w["max_odds"], errors="coerce")
+    w = w[w["max_odds"] >= w["min_odds"]]
+    if w.empty:
+        return []
+    w["gap"] = w["max_odds"] / w["min_odds"] - 1
+    w = w.sort_values("gap", ascending=False).drop_duplicates(["date", "home", "away"]).head(n)
+    lines = [
+        "## 对价提示（不是推荐）",
+        "",
+        "市场上**至少有一家**的报价已经达到最低赔率。这不代表 Tipico 也有这个价，",
+        "所以不记模拟账本。去 App 里看一眼：**Tipico 赔率 ≥ 最低赔率才下**，否则跳过。",
+        "",
+        "| 比赛 | 日期 | 选项 | **最低赔率** | 市场最高 | 市场均价 |",
+        "|---|---|---|---|---|---|",
+    ]
+    for _, r in w.iterrows():
+        t = f" {r['time']}" if isinstance(r.get("time"), str) and r["time"] else ""
+        avg = f"{r['avg_odds']:.2f}" if pd.notna(r.get("avg_odds")) else "—"
+        lines.append(f"| {r['home']} vs {r['away']} | {pd.Timestamp(r['date']):%m-%d}{t} | "
+                     f"{r['label']} | **{r['min_odds']:.2f}** | {r['max_odds']:.2f} | {avg} |")
+    return lines + [""]
+
+
 def _combo_section(picks: pd.DataFrame, all_df: pd.DataFrame, cfg: dict) -> list[str]:
     """Minimum odds for same-match combinations on the matches already picked.
 
@@ -640,6 +681,7 @@ def render_report(today, picks: pd.DataFrame, all_df: pd.DataFrame,
         lines += _id_section(picks)
         lines += _how_to_section(picks)
         lines += _combo_section(picks, all_df, cfg)
+    lines += _watch_section(all_df, cfg)
     lines += uefa_fixture_section(cfg, today, all_df.attrs.get("uefa_schedule"),
                                   all_df.attrs.get("uefa_model"),
                                   all_df.attrs.get("priced") or set())

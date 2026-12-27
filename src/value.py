@@ -14,6 +14,16 @@ def blend(p_model: dict, p_market: dict, w: float) -> dict:
     return {k: w * p_model[k] + (1 - w) * p_market[k] for k in p_market}
 
 
+def model_weight(cfg: dict, market: str) -> float:
+    """blend.model_weight, either one number or one per market."""
+    w = cfg["blend"]["model_weight"]
+    return float(w[market]) if isinstance(w, dict) else float(w)
+
+
+def devig_method(cfg: dict) -> str:
+    return cfg.get("market", {}).get("devig", "proportional")
+
+
 def outcome_label(outcome: str, home: str, away: str) -> str:
     return {
         "H": f"主胜 {home}",
@@ -87,19 +97,20 @@ def available_odds(row, market: str, source: str = "avg") -> tuple[dict, str]:
 
 def evaluate_fixture(row, model, cfg: dict, neutral: bool = False) -> list[dict]:
     """Evaluate every outcome of one fixture; each row carries an is_candidate flag."""
-    vcfg, w = cfg["value"], cfg["blend"]["model_weight"]
+    vcfg = cfg["value"]
     p_model = model.predict(row["home"], row["away"], neutral=neutral)
     if p_model is None:
         return []
 
     out = []
     for market in vcfg["markets"]:
-        p_market, source = market_probs(row, market)
+        p_market, source = market_probs(row, market, devig_method(cfg))
         if p_market is None:
             continue
-        p_final = blend(p_model, p_market, w)
+        p_final = blend(p_model, p_market, model_weight(cfg, market))
         best, price_source = available_odds(row, market, vcfg.get("price_source", "avg"))
         avg = odds_dict(row, AVG_PRE, market) or {}
+        top = odds_dict(row, MAX_PRE, market) or {}
         for o in OUTCOMES[market]:
             p = p_final[o]
             min_needed = (1 + vcfg["min_edge"]) / p
@@ -132,6 +143,7 @@ def evaluate_fixture(row, model, cfg: dict, neutral: bool = False) -> list[dict]
                 "min_odds": min_odds,
                 "best_odds": best_o,
                 "avg_odds": avg.get(o),
+                "max_odds": top.get(o),
                 "edge_best": edge_best,
                 "stake": stake_for(p, min_odds, cfg["staking"]),
                 "is_candidate": is_candidate,
@@ -199,19 +211,20 @@ def evaluate_combos(row, model, cfg: dict, neutral: bool = False) -> list[dict]:
     cannot become candidates on their own. What the report can say is the
     minimum odds worth taking, which is what the user checks in the app.
     """
-    vcfg, w = cfg["value"], cfg["blend"]["model_weight"]
+    vcfg = cfg["value"]
+    w1, wo = model_weight(cfg, "1X2"), model_weight(cfg, "OU25")
     p_model = model.predict(row["home"], row["away"], neutral=neutral)
     if p_model is None or f"{RESULTS[0]}&{GOALS[0]}" not in p_model:
         return []
-    p_mkt_1x2, source = market_probs(row, "1X2")
-    p_mkt_ou, _ = market_probs(row, "OU25")
+    p_mkt_1x2, source = market_probs(row, "1X2", devig_method(cfg))
+    p_mkt_ou, _ = market_probs(row, "OU25", devig_method(cfg))
     if p_mkt_1x2 is None or p_mkt_ou is None:
         return []
 
     model_joint = {c: p_model[c] for c in COMBOS}
     market_joint = fit_joint(model_joint, p_mkt_1x2, p_mkt_ou)
-    final_joint = fit_joint(model_joint,
-                            blend(p_model, p_mkt_1x2, w), blend(p_model, p_mkt_ou, w))
+    p_fin_1x2, p_fin_ou = blend(p_model, p_mkt_1x2, w1), blend(p_model, p_mkt_ou, wo)
+    final_joint = fit_joint(model_joint, p_fin_1x2, p_fin_ou)
 
     out = []
     for c in COMBOS:
@@ -230,8 +243,7 @@ def evaluate_combos(row, model, cfg: dict, neutral: bool = False) -> list[dict]:
             "market_source": source, "price_source": None,
             "fair_odds": 1 / p, "min_odds": min_odds,
             "best_odds": None, "avg_odds": None, "edge_best": None,
-            "naive_odds": 1 / (blend(p_model, p_mkt_1x2, w)[c.split("&")[0]]
-                               * blend(p_model, p_mkt_ou, w)[c.split("&")[1]]),
+            "naive_odds": 1 / (p_fin_1x2[c.split("&")[0]] * p_fin_ou[c.split("&")[1]]),
             "stake": stake_for(p, min_odds, cfg["staking"]),
             "is_candidate": False,
         })

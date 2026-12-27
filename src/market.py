@@ -42,12 +42,57 @@ def devig(odds: list[float]) -> list[float]:
     return [i / s for i in inv]
 
 
-def market_probs(row, market: str) -> tuple[dict | None, str | None]:
-    """De-vigged market probabilities: Pinnacle first, market average as fallback."""
+def devig_shin(odds: list[float]) -> list[float]:
+    """Shin's method: the margin falls more heavily on the long shots.
+
+    Proportional de-vigging spreads the margin evenly, but books load more of
+    it onto the long shots (the favourite-longshot bias), so dividing evenly
+    leaves the long shots too likely and the favourite too unlikely. Shin models
+    the margin as protection against a share z of insiders and solves for z.
+    On the market-average pre-match 1X2 over 22 leagues it beat proportional
+    in every period: log loss 0.9991 -> 0.9986 (2024/25), 1.0020 -> 1.0011
+    (2025/26), 0.9830 -> 0.9812 (2026/27 so far). For a two-way market it is
+    nearly the same as proportional.
+    """
+    pi = [1 / o for o in odds]
+    total = sum(pi)
+    if total <= 1:
+        return [p / total for p in pi]
+
+    def probs(z):
+        return [(math.sqrt(z * z + 4 * (1 - z) * p * p / total) - z) / (2 * (1 - z))
+                for p in pi]
+
+    lo, hi = 0.0, 0.4
+    if sum(probs(hi)) > 1:
+        return devig(odds)
+    for _ in range(60):  # bisection: sum(probs) falls as z rises
+        mid = (lo + hi) / 2
+        if sum(probs(mid)) > 1:
+            lo = mid
+        else:
+            hi = mid
+    p = probs((lo + hi) / 2)
+    s = sum(p)
+    return [v / s for v in p]
+
+
+DEVIG = {"proportional": devig, "shin": devig_shin}
+
+
+def market_probs(row, market: str, method: str = "proportional"
+                 ) -> tuple[dict | None, str | None]:
+    """De-vigged market probabilities: Pinnacle first, market average as fallback.
+
+    `method` is `market.devig` in the config. Closing probabilities (the CLV
+    benchmark) stay proportional so the ledger's numbers remain comparable
+    across time; see closing_probs.
+    """
+    fn = DEVIG[method]
     for name, table in (("pinnacle", SHARP_PRE), ("average", AVG_PRE)):
         odds = get_odds(row, table[market])
         if odds:
-            return dict(zip(OUTCOMES[market], devig(odds))), name
+            return dict(zip(OUTCOMES[market], fn(odds))), name
     return None, None
 
 
@@ -69,7 +114,8 @@ def closing_odds(row, market: str, outcome: str) -> tuple[float | None, str | No
     return None, None
 
 
-def closing_probs(row, market: str) -> tuple[dict | None, str | None]:
+def closing_probs(row, market: str, method: str = "proportional"
+                  ) -> tuple[dict | None, str | None]:
     """De-vigged closing probabilities, and which line they came from.
 
     `closing_odds` divided by a raw closing price, which bakes that line's
@@ -79,11 +125,24 @@ def closing_probs(row, market: str) -> tuple[dict | None, str | None]:
     difference between the two groups in the backtest. Dividing by a de-vigged
     probability removes it, so a CLV measured against a soft line means the
     same thing as one measured against a sharp line.
+
+    This stays proportional even though the pre-match anchor can use Shin
+    (`market.devig`): every clv_novig in the ledger was computed this way, and
+    a metric that changes definition mid-sample cannot be read as a trend.
+    Shin would be about 1 point stricter on the picks this model makes, most
+    of which are long shots — so the proportional figure flatters slightly.
+
+    Anything that compares the close with a pre-match anchor (src/calibrate.py)
+    must pass the anchor's own method: a Shin anchor against a proportional
+    close builds in a gap on every long shot, and a model that rates long shots
+    a little higher than the market then looks as if it predicts the close.
+    That artefact alone read as a 1X2 information share of 0.07 instead of ~0.01.
     """
+    fn = DEVIG[method]
     for table, name in ((SHARP_CLOSE, "pinnacle"), (AVG_CLOSE, "average")):
         d = odds_dict(row, table, market)
         if d:
-            return dict(zip(d, devig(list(d.values())))), name
+            return dict(zip(d, fn(list(d.values())))), name
     return None, None
 
 
