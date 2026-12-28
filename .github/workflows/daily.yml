@@ -45,6 +45,9 @@ jobs:
       - name: 结算已结束的投注
         run: python -m src.ledger settle
 
+      - name: 结算 Tipico 价格和赛前判断的记录
+        run: python -m src.observe settle
+
       - name: 生成报告
         env:
           TARGET_DATE: ${{ inputs.date }}
@@ -63,6 +66,10 @@ jobs:
           echo '## 投注汇总' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           python -m src.ledger summary >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          echo '## 你的记录（小盘口价格 / 赛前判断）' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python -m src.observe summary >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
 
       - name: 提交报告和模拟投注

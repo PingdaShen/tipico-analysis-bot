@@ -24,7 +24,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-from . import intl, ledger, manual, oddsapi, openligadb
+from . import derived, intl, ledger, manual, oddsapi, openligadb
 from .aliases import load_table
 from .config import ROOT, load_config
 from .data import load_fixtures, load_history, recent_seasons
@@ -140,7 +140,8 @@ def competition_names(cfg: dict) -> dict[str, str]:
 
 
 def league_rows(cfg: dict, today, cache: Path, root: Path, fixtures_loader,
-                history_loader, entered: pd.DataFrame | None = None
+                history_loader, entered: pd.DataFrame | None = None,
+                derived_out: list | None = None
                 ) -> tuple[list[dict], list[str], pd.DataFrame]:
     """Evaluate league fixtures from the football-data.co.uk feed.
 
@@ -192,6 +193,10 @@ def league_rows(cfg: dict, today, cache: Path, root: Path, fixtures_loader,
             rows.extend(ev)
             if cfg["value"].get("combos"):
                 rows.extend(evaluate_combos(fx, model, cfg))
+        if derived_out is not None:
+            # market-only, so it needs no team ratings and covers promoted sides too
+            for _, fx in group.iterrows():
+                derived_out.extend(derived.derive_rows(fx, cfg))
     return rows, notes, leftover
 
 
@@ -357,8 +362,9 @@ def analyze(cfg: dict, today, history_loader=load_history, fixtures_loader=load_
         end = today + pd.Timedelta(days=cfg["value"]["horizon_days"])
         entered = entered[(entered["date"] >= today) & (entered["date"] < end)]
 
+    small: list[dict] = []
     rows, lnotes, leftover = league_rows(cfg, today, cache, root, fixtures_loader,
-                                         history_loader, entered)
+                                         history_loader, entered, derived_out=small)
     mrows, mnotes, uefa_model, priced = manual_rows(
         cfg, today, cache, root, leftover, pool_loader, intl_loader, history_loader,
         odds_loader)
@@ -396,6 +402,7 @@ def analyze(cfg: dict, today, history_loader=load_history, fixtures_loader=load_
         df.attrs["uefa_model"] = uefa_model
         df.attrs["priced"] = priced
         df.attrs["uefa_schedule"] = schedule.to_dict("records")
+        df.attrs["derived"] = small
         return df
 
     if all_df.empty:
@@ -564,9 +571,10 @@ def _watch_section(all_df: pd.DataFrame, cfg: dict) -> list[str]:
     The model adds almost nothing to the market (blend.model_weight), so the
     one edge left is a price above the consensus fair value. The feed only says
     some book has it (Max*), not that Tipico does, so these are not candidates
-    and do not go into the paper ledger. Historically, taking the minimum odds
-    on such outcomes would have meant a de-vigged CLV of +1.7% to +4.5% in each
-    of three seasons — but only if Tipico is the book offering the price.
+    and do not go into the paper ledger. There is no evidence these outcomes are
+    better than any other: "CLV if you got the minimum odds" is +3% by
+    construction (min_odds is fair * 1.03), and it is just as high for a random
+    outcome. The list only saves the user looking up every match in the app.
     """
     n = cfg["value"].get("watch_rows", 0)
     if not n or all_df.empty or "max_odds" not in all_df.columns:
@@ -596,6 +604,49 @@ def _watch_section(all_df: pd.DataFrame, cfg: dict) -> list[str]:
         lines.append(f"| {r['home']} vs {r['away']} | {pd.Timestamp(r['date']):%m-%d}{t} | "
                      f"{r['label']} | **{r['min_odds']:.2f}** | {r['max_odds']:.2f} | {avg} |")
     return lines + [""]
+
+
+def _markets_pointer(small: list[dict]) -> list[str]:
+    if not small:
+        return []
+    n = len({r["match_id"] for r in small})
+    return ["## 小盘口公平价", "",
+            f"{n} 场联赛的双方进球、双重机会、平局退款、其他大小球线、单队进球、三项让球："
+            "[markets_latest.md](markets_latest.md)。",
+            "Tipico 的价格 ≥ 门槛时，用 **record-observation** 表单记下来（不是推荐，是在攒数据）。",
+            ""]
+
+
+def markets_markdown(small: list[dict], today, cfg: dict) -> str:
+    """The small-market fair prices, one short table per match, grouped by league."""
+    lines = [f"# 小盘口公平价 · {pd.Timestamp(today):%Y-%m-%d}", "",
+             "从市场的胜平负和大小球 2.5 推导，**不用本项目的球队评分**。",
+             f"门槛 = 公平价 × (1 + {cfg['value']['min_edge']:.0%} + 该选项历史上的高估幅度)。",
+             "**只有 Tipico 的价格 ≥ 门槛才值得记录**；这些没有经过任何 CLV 检验，不是推荐。",
+             "用 Actions 里的 **record-observation** 表单记录（比赛 ID 点代码块右上角复制）。", ""]
+    if not small:
+        return "\n".join(lines + ["今天没有可推导的比赛（需要同时有胜平负和大小球 2.5 的市场价）。"])
+    df = pd.DataFrame(small)
+    names = competition_names(cfg)
+    shown = derived.SHOWN
+    for div, g in df.groupby("div", sort=False):
+        lines += [f"## {names.get(div, div)}", ""]
+        for mid, m in g.groupby("match_id", sort=False):
+            r0 = m.iloc[0]
+            t = f" {r0['time']}" if isinstance(r0.get("time"), str) and r0["time"] else ""
+            lines += [f"### {r0['home']} vs {r0['away']}",
+                      f"{pd.Timestamp(r0['date']):%m-%d}{t} · "
+                      f"进球期望 {r0['lam']:.2f} : {r0['mu']:.2f}", "",
+                      "```", mid, "```", "",
+                      "| 选项 | Tipico 里叫 | 公平 | **门槛** |", "|---|---|---|---|"]
+            m = m.set_index("selection")
+            for sel in shown:
+                if sel in m.index:
+                    r = m.loc[sel]
+                    lines.append(f"| {r['label']} | {r['tipico_name']} | {r['fair_odds']:.2f} | "
+                                 f"**{r['min_odds']:.2f}** |")
+            lines.append("")
+    return "\n".join(lines)
 
 
 def _combo_section(picks: pd.DataFrame, all_df: pd.DataFrame, cfg: dict) -> list[str]:
@@ -682,6 +733,7 @@ def render_report(today, picks: pd.DataFrame, all_df: pd.DataFrame,
         lines += _how_to_section(picks)
         lines += _combo_section(picks, all_df, cfg)
     lines += _watch_section(all_df, cfg)
+    lines += _markets_pointer(all_df.attrs.get("derived") or [])
     lines += uefa_fixture_section(cfg, today, all_df.attrs.get("uefa_schedule"),
                                   all_df.attrs.get("uefa_model"),
                                   all_df.attrs.get("priced") or set())
@@ -705,6 +757,12 @@ def run(cfg: dict, today=None, root: Path = ROOT, **loaders) -> pd.DataFrame:
     (reports / "latest.md").write_text(report, encoding="utf-8")
     if not all_df.empty:
         all_df.to_csv(reports / f"{today:%Y-%m-%d}_all.csv", index=False)
+    small = all_df.attrs.get("derived") or []
+    if small:
+        pd.DataFrame(small).to_csv(reports / f"{today:%Y-%m-%d}_markets.csv", index=False)
+    markets = markets_markdown(small, today, cfg)
+    (reports / f"{today:%Y-%m-%d}_markets.md").write_text(markets, encoding="utf-8")
+    (reports / "markets_latest.md").write_text(markets, encoding="utf-8")
     if not picks.empty:
         picks.to_csv(reports / f"{today:%Y-%m-%d}_picks.csv", index=False)
         ledger.append_paper(picks, cfg, root, today.date())

@@ -1,0 +1,123 @@
+name: record-observation
+
+# 记录你在 Tipico App 里看到的价格，或者你自己的赛前判断（手机上也能操作）。
+# 不是投注记录：下了真钱的注仍然用 record-bet。
+# 比赛 ID 在 reports/markets_latest.md 里，每场比赛下面的代码块。
+on:
+  workflow_dispatch:
+    inputs:
+      match_id:
+        description: "比赛 ID（从 markets_latest.md 复制，例如 20261228-E0-Chelsea-AstonVilla）"
+        required: true
+        type: string
+      selection:
+        description: "选项"
+        required: true
+        type: choice
+        options:
+          - "H 主胜"
+          - "D 平局"
+          - "A 客胜"
+          - "O25 大于 2.5 球"
+          - "U25 小于 2.5 球"
+          - "BTTS_Y 双方都进球：是"
+          - "BTTS_N 双方都进球：否"
+          - "O15 大于 1.5 球"
+          - "U15 小于 1.5 球"
+          - "O35 大于 3.5 球"
+          - "U35 小于 3.5 球"
+          - "DC_1X 双重机会：主胜或平"
+          - "DC_X2 双重机会：客胜或平"
+          - "DC_12 双重机会：不平"
+          - "DNB_H 平局退款：主胜"
+          - "DNB_A 平局退款：客胜"
+          - "HCH_H 主让 1 球（三项）：主胜"
+          - "HCH_D 主让 1 球（三项）：平"
+          - "HCH_A 主让 1 球（三项）：客胜"
+          - "HCA_H 客让 1 球（三项）：主胜"
+          - "HCA_D 客让 1 球（三项）：平"
+          - "HCA_A 客让 1 球（三项）：客胜"
+          - "H_O05 主队进球：大于 0.5"
+          - "H_O15 主队进球：大于 1.5"
+          - "H_U15 主队进球：小于 1.5"
+          - "A_O05 客队进球：大于 0.5"
+          - "A_O15 客队进球：大于 1.5"
+          - "A_U15 客队进球：小于 1.5"
+      odds:
+        description: "Tipico 的赔率，例如 1.95（价格记录必填；判断可留空）"
+        required: false
+        type: string
+      kind:
+        description: "这条是什么"
+        required: true
+        type: choice
+        options:
+          - "价格记录（Tipico 价 ≥ 门槛）"
+          - "我的判断（赛前倾向）"
+      reason:
+        description: "判断的理由（价格记录不用选）"
+        required: false
+        type: choice
+        options:
+          - "无"
+          - "lineup 首发/阵容意外"
+          - "injury 伤停"
+          - "rotation 轮换"
+          - "tactics 战术/教练意图"
+          - "motivation 战意/赛程形势"
+          - "fatigue 赛程密度/体能"
+          - "weather 天气/场地"
+          - "other 其他"
+      note:
+        description: "备注（可留空），例如：帕尔默替补"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ledger-write
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 记录
+        env:
+          MATCH_ID: ${{ inputs.match_id }}
+          SELECTION: ${{ inputs.selection }}
+          ODDS: ${{ inputs.odds }}
+          KIND: ${{ inputs.kind }}
+          REASON: ${{ inputs.reason }}
+          NOTE: ${{ inputs.note }}
+        run: |
+          set -- "$MATCH_ID" "${SELECTION%% *}"
+          [ -n "$ODDS" ] && set -- "$@" --odds "$ODDS"
+          case "$KIND" in 我的判断*) set -- "$@" --lean ;; esac
+          [ "$REASON" != "无" ] && [ -n "$REASON" ] && set -- "$@" --reason "${REASON%% *}"
+          [ -n "$NOTE" ] && set -- "$@" --note "$NOTE"
+          python -m src.observe add "$@" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: 提交记录
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bets
+          if git diff --staged --quiet; then
+            echo "没有变化，不提交。"
+            exit 0
+          fi
+          git commit -m "记录观察 ${{ inputs.match_id }}"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
