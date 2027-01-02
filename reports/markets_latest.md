@@ -1,4 +1,4 @@
-# 小盘口公平价 · 2027-01-01
+# 小盘口公平价 · 2027-01-02
 
 从市场的胜平负和大小球 2.5 推导，**不用本项目的球队评分**。
 门槛 = 公平价 × (1 + 3% + 该选项历史上的高估幅度)。
@@ -6,31 +6,6 @@
 用 Actions 里的 **record-observation** 表单记录（比赛 ID 点代码块右上角复制）。
 
 ## 英超
-
-### Leeds vs Everton
-01-01 21:00 · 进球期望 1.62 : 0.91
-
-```
-20270101-E0-Leeds-Everton
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 2.07 | **2.13** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 1.94 | **2.08** |
-| 大于 1.5 球 | Über 1,5 | 1.38 | **1.43** |
-| 小于 1.5 球 | Unter 1,5 | 3.62 | **3.84** |
-| 大于 3.5 球 | Über 3,5 | 4.04 | **4.28** |
-| 小于 3.5 球 | Unter 3,5 | 1.33 | **1.37** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.26 | **1.30** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.15 | **2.23** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.42** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.38 | **1.44** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.61 | **3.82** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.45 | **3.96** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 14.28 | **16.06** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.08 | **2.17** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 4.35 | **4.48** |
 
 ### Brighton vs Man United
 01-02 13:30 · 进球期望 1.98 : 1.28
@@ -207,534 +182,57 @@
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.03 | **2.12** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.37 | **2.44** |
 
-## 英冠
-
-### Millwall vs Wolves
-01-01 13:30 · 进球期望 1.17 : 1.58
+### Chelsea vs Newcastle
+01-03 15:00 · 进球期望 1.97 : 1.21
 
 ```
-20270101-E1-Millwall-Wolves
+20270103-E0-Chelsea-Newcastle
 ```
 
 | 选项 | Tipico 里叫 | 公平 | **门槛** |
 |---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.81 | **1.87** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.23 | **2.39** |
-| 大于 1.5 球 | Über 1,5 | 1.31 | **1.35** |
-| 小于 1.5 球 | Unter 1,5 | 4.25 | **4.51** |
-| 大于 3.5 球 | Über 3,5 | 3.39 | **3.59** |
-| 小于 3.5 球 | Unter 3,5 | 1.42 | **1.47** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.86 | **1.92** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.38 | **1.43** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.42** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.67 | **2.79** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.60 | **1.69** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 8.84 | **10.16** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.17 | **4.69** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.07 | **3.21** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.14 | **2.20** |
-
-### Birmingham vs Portsmouth
-01-01 16:00 · 进球期望 1.66 : 0.91
-
-```
-20270101-E1-Birmingham-Portsmouth
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 2.04 | **2.10** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 1.96 | **2.10** |
-| 大于 1.5 球 | Über 1,5 | 1.36 | **1.41** |
-| 小于 1.5 球 | Unter 1,5 | 3.74 | **3.97** |
-| 大于 3.5 球 | Über 3,5 | 3.88 | **4.11** |
-| 小于 3.5 球 | Unter 3,5 | 1.35 | **1.39** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.25 | **1.29** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.19 | **2.27** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.34 | **1.41** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.37 | **1.43** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.72 | **3.93** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.34 | **3.83** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 14.58 | **16.40** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.02 | **2.11** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 4.31 | **4.44** |
-
-### Bristol City vs West Ham
-01-01 16:00 · 进球期望 0.94 : 1.85
-
-```
-20270101-E1-BristolCity-WestHam
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.93 | **1.98** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.08 | **2.23** |
-| 大于 1.5 球 | Über 1,5 | 1.29 | **1.34** |
-| 小于 1.5 球 | Unter 1,5 | 4.40 | **4.67** |
-| 大于 3.5 球 | Über 3,5 | 3.26 | **3.46** |
-| 小于 3.5 球 | Unter 3,5 | 1.44 | **1.49** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 2.40 | **2.47** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.22 | **1.27** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.31 | **1.37** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 4.20 | **4.38** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.31 | **1.39** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 15.91 | **18.28** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 2.92 | **3.28** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 4.13 | **4.32** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.81 | **1.86** |
-
-### Derby vs Blackburn
-01-01 16:00 · 进球期望 1.44 : 1.25
-
-```
-20270101-E1-Derby-Blackburn
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.82 | **1.87** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.22 | **2.38** |
-| 大于 1.5 球 | Über 1,5 | 1.32 | **1.37** |
-| 小于 1.5 球 | Unter 1,5 | 4.09 | **4.34** |
-| 大于 3.5 球 | Über 3,5 | 3.52 | **3.73** |
-| 小于 3.5 球 | Unter 3,5 | 1.40 | **1.44** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.47 | **1.52** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.70 | **1.75** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.37 | **1.43** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.78 | **1.86** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.28 | **2.42** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.01 | **5.76** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 7.20 | **8.10** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.37 | **2.47** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.82 | **2.91** |
-
-### Middlesbrough vs Preston
-01-01 16:00 · 进球期望 2.53 : 0.79
-
-```
-20270101-E1-Middlesbrough-Preston
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.97 | **2.03** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.03 | **2.18** |
-| 大于 1.5 球 | Über 1,5 | 1.18 | **1.22** |
-| 小于 1.5 球 | Unter 1,5 | 6.57 | **6.97** |
-| 大于 3.5 球 | Über 3,5 | 2.35 | **2.49** |
-| 小于 3.5 球 | Unter 3,5 | 1.74 | **1.80** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.10 | **1.13** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 3.94 | **4.08** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.19 | **1.25** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.12 | **1.17** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 9.08 | **9.55** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 1.88 | **2.16** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 36.88 | **41.49** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.39 | **1.45** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 5.28 | **5.44** |
-
-### Norwich vs Lincoln
-01-01 16:00 · 进球期望 1.92 : 0.98
-
-```
-20270101-E1-Norwich-Lincoln
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.86 | **1.91** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.16 | **2.32** |
-| 大于 1.5 球 | Über 1,5 | 1.26 | **1.31** |
-| 小于 1.5 球 | Unter 1,5 | 4.78 | **5.07** |
-| 大于 3.5 球 | Über 3,5 | 3.03 | **3.20** |
-| 小于 3.5 球 | Unter 3,5 | 1.49 | **1.54** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.22 | **1.26** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.43 | **2.52** |
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.65 | **1.70** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.55 | **2.73** |
+| 大于 1.5 球 | Über 1,5 | 1.20 | **1.25** |
+| 小于 1.5 球 | Unter 1,5 | 5.88 | **6.24** |
+| 大于 3.5 球 | Über 3,5 | 2.56 | **2.71** |
+| 小于 3.5 球 | Unter 3,5 | 1.64 | **1.70** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.29 | **1.33** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.20 | **2.28** |
 | 双重机会：不平 | Doppelte Chance 12 | 1.30 | **1.36** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.31 | **1.36** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 4.23 | **4.47** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 2.84 | **3.26** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 15.52 | **17.46** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.75 | **1.83** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.90 | **4.02** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.41 | **1.47** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.41 | **3.60** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.09 | **3.56** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.89 | **12.25** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.71 | **1.79** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.95 | **3.04** |
 
-### Southampton vs Cardiff
-01-01 16:00 · 进球期望 2.17 : 1.65
-
-```
-20270101-E1-Southampton-Cardiff
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.39 | **1.43** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 3.57 | **3.83** |
-| 大于 1.5 球 | Über 1,5 | 1.11 | **1.15** |
-| 小于 1.5 球 | Unter 1,5 | 9.85 | **10.46** |
-| 大于 3.5 球 | Über 3,5 | 1.88 | **1.99** |
-| 小于 3.5 球 | Unter 3,5 | 2.13 | **2.21** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.41 | **1.45** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.98 | **2.05** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.27 | **1.33** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.59 | **1.65** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.71 | **2.85** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.36 | **3.86** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 7.07 | **7.96** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.56 | **1.63** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.04 | **2.10** |
-
-### Swansea vs Charlton
-01-01 16:00 · 进球期望 2.04 : 0.95
+### Man City vs Tottenham
+01-03 17:30 · 进球期望 2.04 : 1.12
 
 ```
-20270101-E1-Swansea-Charlton
+20270103-E0-ManCity-Tottenham
 ```
 
 | 选项 | Tipico 里叫 | 公平 | **门槛** |
 |---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.85 | **1.91** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.17 | **2.33** |
-| 大于 1.5 球 | Über 1,5 | 1.24 | **1.29** |
-| 小于 1.5 球 | Unter 1,5 | 5.13 | **5.44** |
-| 大于 3.5 球 | Über 3,5 | 2.84 | **3.01** |
-| 小于 3.5 球 | Unter 3,5 | 1.54 | **1.59** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.19 | **1.23** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.64 | **2.73** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.28 | **1.34** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.26 | **1.31** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 4.81 | **5.08** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 2.59 | **2.97** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 17.85 | **20.08** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.65 | **1.73** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 4.05 | **4.17** |
-
-### Watford vs QPR
-01-01 16:00 · 进球期望 1.32 : 1.47
-
-```
-20270101-E1-Watford-QPR
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.75 | **1.81** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.33 | **2.49** |
-| 大于 1.5 球 | Über 1,5 | 1.29 | **1.34** |
-| 小于 1.5 球 | Unter 1,5 | 4.41 | **4.68** |
-| 大于 3.5 球 | Über 3,5 | 3.27 | **3.46** |
-| 小于 3.5 球 | Unter 3,5 | 1.44 | **1.49** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.68 | **1.73** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.50 | **1.55** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.42** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.22 | **2.31** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.82 | **1.93** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 6.72 | **7.73** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.05 | **5.68** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.64 | **2.76** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.31 | **2.38** |
-
-### West Brom vs Stoke
-01-01 16:00 · 进球期望 1.39 : 1.09
-
-```
-20270101-E1-WestBrom-Stoke
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.98 | **2.04** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.02 | **2.17** |
-| 大于 1.5 球 | Über 1,5 | 1.40 | **1.45** |
-| 小于 1.5 球 | Unter 1,5 | 3.51 | **3.73** |
-| 大于 3.5 球 | Über 3,5 | 4.19 | **4.44** |
-| 小于 3.5 球 | Unter 3,5 | 1.31 | **1.36** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.41 | **1.45** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.75 | **1.82** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.39 | **1.46** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.67 | **1.75** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.48 | **2.63** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 4.83 | **5.55** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 8.68 | **9.76** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.47 | **2.59** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.35 | **3.45** |
-
-### Wrexham vs Bolton
-01-01 16:00 · 进球期望 1.57 : 1.02
-
-```
-20270101-E1-Wrexham-Bolton
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.95 | **2.01** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.05 | **2.20** |
-| 大于 1.5 球 | Über 1,5 | 1.36 | **1.41** |
-| 小于 1.5 球 | Unter 1,5 | 3.81 | **4.04** |
-| 大于 3.5 球 | Über 3,5 | 3.81 | **4.04** |
-| 小于 3.5 球 | Unter 3,5 | 1.36 | **1.40** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.31 | **1.35** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.98 | **2.05** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.42** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.48 | **1.55** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.07 | **3.25** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.83 | **4.40** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 11.19 | **12.59** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.14 | **2.24** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.69 | **3.80** |
-
-### Burnley vs Sheffield United
-01-01 18:30 · 进球期望 1.22 : 1.50
-
-```
-20270101-E1-Burnley-SheffieldUnited
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.81 | **1.86** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.24 | **2.40** |
-| 大于 1.5 球 | Über 1,5 | 1.31 | **1.36** |
-| 小于 1.5 球 | Unter 1,5 | 4.18 | **4.43** |
-| 大于 3.5 球 | Über 3,5 | 3.45 | **3.65** |
-| 小于 3.5 球 | Unter 3,5 | 1.41 | **1.46** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.75 | **1.81** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.44 | **1.49** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.43** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.41 | **2.52** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.71 | **1.81** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 7.73 | **8.88** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.66 | **5.25** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.90 | **3.03** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.27 | **2.34** |
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.69 | **1.74** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.44 | **2.62** |
+| 大于 1.5 球 | Über 1,5 | 1.21 | **1.25** |
+| 小于 1.5 球 | Unter 1,5 | 5.80 | **6.16** |
+| 大于 3.5 球 | Über 3,5 | 2.58 | **2.73** |
+| 小于 3.5 球 | Unter 3,5 | 1.63 | **1.69** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.25 | **1.29** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.38 | **2.47** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.28 | **1.35** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.34 | **1.40** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.92 | **4.14** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 2.82 | **3.25** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 13.11 | **14.75** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.66 | **1.73** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.25 | **3.34** |
 
 ## 英甲
-
-### AFC Wimbledon vs Peterboro
-01-01 16:00 · 进球期望 1.34 : 1.59
-
-```
-20270101-E2-AFCWimbledon-Peterboro
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.68 | **1.73** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.47 | **2.64** |
-| 大于 1.5 球 | Über 1,5 | 1.26 | **1.30** |
-| 小于 1.5 球 | Unter 1,5 | 4.92 | **5.22** |
-| 大于 3.5 球 | Über 3,5 | 2.96 | **3.13** |
-| 小于 3.5 球 | Unter 3,5 | 1.51 | **1.56** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.74 | **1.80** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.47 | **1.52** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.34 | **1.41** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.34 | **2.44** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.74 | **1.85** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 6.99 | **8.03** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.56 | **5.14** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.57 | **2.69** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.12 | **2.18** |
-
-### Barnsley vs Notts County
-01-01 16:00 · 进球期望 1.45 : 1.48
-
-```
-20270101-E2-Barnsley-NottsCounty
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.67 | **1.72** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.49 | **2.66** |
-| 大于 1.5 球 | Über 1,5 | 1.26 | **1.30** |
-| 小于 1.5 球 | Unter 1,5 | 4.91 | **5.21** |
-| 大于 3.5 球 | Über 3,5 | 2.96 | **3.13** |
-| 小于 3.5 球 | Unter 3,5 | 1.51 | **1.56** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.61 | **1.65** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.58 | **1.63** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.41** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.03 | **2.12** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.97 | **2.08** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.73 | **6.58** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.46 | **6.14** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.35 | **2.45** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.30 | **2.36** |
-
-### Blackpool vs Doncaster
-01-01 16:00 · 进球期望 1.35 : 1.57
-
-```
-20270101-E2-Blackpool-Doncaster
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.69 | **1.74** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.45 | **2.63** |
-| 大于 1.5 球 | Über 1,5 | 1.26 | **1.31** |
-| 小于 1.5 球 | Unter 1,5 | 4.85 | **5.14** |
-| 大于 3.5 球 | Über 3,5 | 2.99 | **3.17** |
-| 小于 3.5 球 | Unter 3,5 | 1.50 | **1.55** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.73 | **1.78** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.48 | **1.53** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.41** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.31 | **2.41** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.77 | **1.87** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 6.87 | **7.90** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.67 | **5.25** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.57 | **2.68** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.15 | **2.21** |
-
-### Bromley vs Stevenage
-01-01 16:00 · 进球期望 1.14 : 1.36
-
-```
-20270101-E2-Bromley-Stevenage
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.96 | **2.01** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.05 | **2.19** |
-| 大于 1.5 球 | Über 1,5 | 1.39 | **1.44** |
-| 小于 1.5 球 | Unter 1,5 | 3.56 | **3.77** |
-| 大于 3.5 球 | Über 3,5 | 4.13 | **4.37** |
-| 小于 3.5 球 | Unter 3,5 | 1.32 | **1.36** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.71 | **1.76** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.44 | **1.49** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.39 | **1.46** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.36 | **2.46** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.74 | **1.84** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 8.00 | **9.19** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.10 | **5.74** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.19 | **3.33** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.53 | **2.60** |
-
-### Leyton Orient vs Oxford
-01-01 16:00 · 进球期望 1.42 : 1.47
-
-```
-20270101-E2-LeytonOrient-Oxford
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.69 | **1.74** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.45 | **2.62** |
-| 大于 1.5 球 | Über 1,5 | 1.26 | **1.31** |
-| 小于 1.5 球 | Unter 1,5 | 4.78 | **5.08** |
-| 大于 3.5 球 | Über 3,5 | 3.03 | **3.21** |
-| 小于 3.5 球 | Unter 3,5 | 1.49 | **1.54** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.62 | **1.67** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.56 | **1.61** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.41** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.06 | **2.15** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.94 | **2.05** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.90 | **6.78** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.40 | **6.07** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.40 | **2.51** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.31 | **2.37** |
-
-### Reading vs Milton Keynes Dons
-01-01 16:00 · 进球期望 1.82 : 1.17
-
-```
-20270101-E2-Reading-MiltonKeynesDons
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.72 | **1.77** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.39 | **2.56** |
-| 大于 1.5 球 | Über 1,5 | 1.24 | **1.29** |
-| 小于 1.5 球 | Unter 1,5 | 5.09 | **5.40** |
-| 大于 3.5 球 | Über 3,5 | 2.87 | **3.04** |
-| 小于 3.5 球 | Unter 3,5 | 1.54 | **1.59** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.31 | **1.35** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.09 | **2.16** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.32 | **1.38** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.46 | **1.52** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.19 | **3.37** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.38 | **3.89** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.45 | **11.75** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.84 | **1.93** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.08 | **3.17** |
-
-### Sheffield Weds vs Huddersfield
-01-01 16:00 · 进球期望 1.28 : 1.64
-
-```
-20270101-E2-SheffieldWeds-Huddersfield
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.70 | **1.75** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.42 | **2.60** |
-| 大于 1.5 球 | Über 1,5 | 1.26 | **1.30** |
-| 小于 1.5 球 | Unter 1,5 | 4.86 | **5.15** |
-| 大于 3.5 球 | Über 3,5 | 2.99 | **3.17** |
-| 小于 3.5 球 | Unter 3,5 | 1.50 | **1.55** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.83 | **1.89** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.41 | **1.46** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.34 | **1.40** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.55 | **2.66** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.64 | **1.74** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 7.89 | **9.07** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.18 | **4.70** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.74 | **2.86** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.05 | **2.11** |
-
-### Wigan vs Bradford
-01-01 16:00 · 进球期望 1.09 : 1.36
-
-```
-20270101-E2-Wigan-Bradford
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 2.00 | **2.06** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.00 | **2.14** |
-| 大于 1.5 球 | Über 1,5 | 1.41 | **1.46** |
-| 小于 1.5 球 | Unter 1,5 | 3.42 | **3.63** |
-| 大于 3.5 球 | Über 3,5 | 4.34 | **4.59** |
-| 小于 3.5 球 | Unter 3,5 | 1.30 | **1.34** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.73 | **1.78** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.42 | **1.47** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.40 | **1.46** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.43 | **2.54** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.70 | **1.80** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 8.54 | **9.81** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.00 | **5.63** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.37 | **3.52** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.55 | **2.62** |
-
-### Wycombe vs Leicester
-01-01 16:00 · 进球期望 1.43 : 1.68
-
-```
-20270101-E2-Wycombe-Leicester
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.60 | **1.65** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.67 | **2.87** |
-| 大于 1.5 球 | Über 1,5 | 1.21 | **1.26** |
-| 小于 1.5 球 | Unter 1,5 | 5.66 | **6.01** |
-| 大于 3.5 球 | Über 3,5 | 2.63 | **2.79** |
-| 小于 3.5 球 | Unter 3,5 | 1.61 | **1.67** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.76 | **1.81** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.48 | **1.53** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.33 | **1.39** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.33 | **2.43** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.75 | **1.85** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 6.65 | **7.64** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.40 | **4.95** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.38 | **2.49** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.99 | **2.05** |
 
 ### Cambridge vs Mansfield
 01-02 16:00 · 进球期望 1.50 : 1.21
@@ -812,256 +310,6 @@
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 5.62 | **5.79** |
 
 ## 英乙
-
-### Accrington vs Shrewsbury
-01-01 16:00 · 进球期望 1.50 : 1.05
-
-```
-20270101-E3-Accrington-Shrewsbury
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.95 | **2.01** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.05 | **2.20** |
-| 大于 1.5 球 | Über 1,5 | 1.37 | **1.42** |
-| 小于 1.5 球 | Unter 1,5 | 3.71 | **3.94** |
-| 大于 3.5 球 | Über 3,5 | 3.92 | **4.15** |
-| 小于 3.5 球 | Unter 3,5 | 1.34 | **1.39** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.35 | **1.39** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.89 | **1.95** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.37 | **1.44** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.55 | **1.62** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.81 | **2.98** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 4.17 | **4.80** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.04 | **11.30** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.25 | **2.36** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.52 | **3.63** |
-
-### Colchester vs Rotherham
-01-01 16:00 · 进球期望 1.37 : 1.19
-
-```
-20270101-E3-Colchester-Rotherham
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.90 | **1.96** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.11 | **2.26** |
-| 大于 1.5 球 | Über 1,5 | 1.37 | **1.41** |
-| 小于 1.5 球 | Unter 1,5 | 3.74 | **3.96** |
-| 大于 3.5 球 | Über 3,5 | 3.89 | **4.12** |
-| 小于 3.5 球 | Unter 3,5 | 1.35 | **1.39** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.47 | **1.51** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.68 | **1.74** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.38 | **1.45** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.79 | **1.87** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.27 | **2.41** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.22 | **6.00** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 7.43 | **8.35** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.50 | **2.62** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.99 | **3.08** |
-
-### Crewe vs Oldham
-01-01 16:00 · 进球期望 1.47 : 1.32
-
-```
-20270101-E3-Crewe-Oldham
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.75 | **1.80** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.33 | **2.50** |
-| 大于 1.5 球 | Über 1,5 | 1.29 | **1.34** |
-| 小于 1.5 球 | Unter 1,5 | 4.43 | **4.70** |
-| 大于 3.5 球 | Über 3,5 | 3.26 | **3.45** |
-| 小于 3.5 球 | Unter 3,5 | 1.44 | **1.49** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.50 | **1.54** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.67 | **1.73** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.42** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.83 | **1.91** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.21 | **2.34** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.06 | **5.82** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 6.68 | **7.52** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.31 | **2.41** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.63 | **2.71** |
-
-### Grimsby vs Tranmere
-01-01 16:00 · 进球期望 1.97 : 1.18
-
-```
-20270101-E3-Grimsby-Tranmere
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.66 | **1.71** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.51 | **2.69** |
-| 大于 1.5 球 | Über 1,5 | 1.21 | **1.25** |
-| 小于 1.5 球 | Unter 1,5 | 5.81 | **6.16** |
-| 大于 3.5 球 | Über 3,5 | 2.58 | **2.73** |
-| 小于 3.5 球 | Unter 3,5 | 1.63 | **1.69** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.28 | **1.32** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.23 | **2.31** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.29 | **1.36** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.40 | **1.46** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.51 | **3.70** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.04 | **3.50** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 11.35 | **12.77** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.70 | **1.78** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.02 | **3.11** |
-
-### Newport County vs Barnet
-01-01 16:00 · 进球期望 1.29 : 1.45
-
-```
-20270101-E3-NewportCounty-Barnet
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.79 | **1.84** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.27 | **2.43** |
-| 大于 1.5 球 | Über 1,5 | 1.31 | **1.36** |
-| 小于 1.5 球 | Unter 1,5 | 4.22 | **4.48** |
-| 大于 3.5 球 | Über 3,5 | 3.41 | **3.61** |
-| 小于 3.5 球 | Unter 3,5 | 1.41 | **1.46** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.67 | **1.72** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.49 | **1.54** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.37 | **1.43** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.22 | **2.32** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.82 | **1.93** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 6.85 | **7.87** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.11 | **5.75** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.71 | **2.84** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.36 | **2.43** |
-
-### Port Vale vs Fleetwood Town
-01-01 16:00 · 进球期望 1.46 : 1.03
-
-```
-20270101-E3-PortVale-FleetwoodTown
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 2.00 | **2.06** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.00 | **2.14** |
-| 大于 1.5 球 | Über 1,5 | 1.39 | **1.44** |
-| 小于 1.5 球 | Unter 1,5 | 3.54 | **3.75** |
-| 大于 3.5 球 | Über 3,5 | 4.16 | **4.40** |
-| 小于 3.5 球 | Unter 3,5 | 1.32 | **1.36** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.35 | **1.39** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.87 | **1.93** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.38 | **1.45** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.56 | **1.63** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.79 | **2.95** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 4.30 | **4.94** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.14 | **11.41** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.33 | **2.43** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.63 | **3.74** |
-
-### Rochdale vs Chesterfield
-01-01 16:00 · 进球期望 1.03 : 2.05
-
-```
-20270101-E3-Rochdale-Chesterfield
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.77 | **1.82** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.31 | **2.47** |
-| 大于 1.5 球 | Über 1,5 | 1.22 | **1.27** |
-| 小于 1.5 球 | Unter 1,5 | 5.49 | **5.83** |
-| 大于 3.5 球 | Über 3,5 | 2.69 | **2.85** |
-| 小于 3.5 球 | Unter 3,5 | 1.59 | **1.65** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 2.52 | **2.60** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.22 | **1.26** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.28 | **1.34** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 4.38 | **4.55** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.30 | **1.37** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 15.38 | **17.67** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 2.68 | **3.02** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.61 | **3.78** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.65 | **1.70** |
-
-### Swindon vs Crawley Town
-01-01 16:00 · 进球期望 1.68 : 1.16
-
-```
-20270101-E3-Swindon-CrawleyTown
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.77 | **1.82** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.30 | **2.46** |
-| 大于 1.5 球 | Über 1,5 | 1.28 | **1.33** |
-| 小于 1.5 球 | Unter 1,5 | 4.57 | **4.85** |
-| 大于 3.5 球 | Über 3,5 | 3.16 | **3.34** |
-| 小于 3.5 球 | Unter 3,5 | 1.46 | **1.51** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.35 | **1.39** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.95 | **2.02** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.34 | **1.40** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.53 | **1.60** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.88 | **3.05** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.80 | **4.36** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 9.52 | **10.71** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.00 | **2.09** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.09 | **3.18** |
-
-### Walsall vs Cheltenham
-01-01 16:00 · 进球期望 2.15 : 1.04
-
-```
-20270101-E3-Walsall-Cheltenham
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.74 | **1.79** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.35 | **2.52** |
-| 大于 1.5 球 | Über 1,5 | 1.20 | **1.25** |
-| 小于 1.5 球 | Unter 1,5 | 5.94 | **6.30** |
-| 大于 3.5 球 | Über 3,5 | 2.54 | **2.69** |
-| 小于 3.5 球 | Unter 3,5 | 1.65 | **1.71** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.20 | **1.24** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 2.65 | **2.75** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.26 | **1.32** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.27 | **1.32** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 4.71 | **4.96** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 2.53 | **2.90** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 16.45 | **18.51** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.58 | **1.65** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.60 | **3.71** |
-
-### York vs Salford
-01-01 16:00 · 进球期望 1.74 : 1.44
-
-```
-20270101-E3-York-Salford
-```
-
-| 选项 | Tipico 里叫 | 公平 | **门槛** |
-|---|---|---|---|
-| 双方都进球：是 | Beide Teams treffen: Ja | 1.58 | **1.63** |
-| 双方都进球：否 | Beide Teams treffen: Nein | 2.73 | **2.93** |
-| 大于 1.5 球 | Über 1,5 | 1.20 | **1.25** |
-| 小于 1.5 球 | Unter 1,5 | 5.92 | **6.28** |
-| 大于 3.5 球 | Über 3,5 | 2.55 | **2.70** |
-| 小于 3.5 球 | Unter 3,5 | 1.65 | **1.70** |
-| 双重机会：主胜或平 | Doppelte Chance 1X | 1.46 | **1.50** |
-| 双重机会：客胜或平 | Doppelte Chance X2 | 1.80 | **1.86** |
-| 双重机会：不平 | Doppelte Chance 12 | 1.32 | **1.38** |
-| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.70 | **1.78** |
-| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.42 | **2.56** |
-| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 4.18 | **4.80** |
-| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 6.89 | **7.75** |
-| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.92 | **2.01** |
-| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.38 | **2.45** |
 
 ### Gillingham vs Exeter
 01-02 16:00 · 进球期望 1.40 : 1.13
@@ -1542,6 +790,106 @@
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.68 | **2.80** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.86 | **1.92** |
 
+### Le Mans vs Lyon
+01-03 15:00 · 进球期望 1.07 : 1.58
+
+```
+20270103-F1-LeMans-Lyon
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.89 | **1.95** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.12 | **2.27** |
+| 大于 1.5 球 | Über 1,5 | 1.34 | **1.38** |
+| 小于 1.5 球 | Unter 1,5 | 3.98 | **4.23** |
+| 大于 3.5 球 | Über 3,5 | 3.62 | **3.84** |
+| 小于 3.5 球 | Unter 3,5 | 1.38 | **1.43** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.95 | **2.01** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.33 | **1.38** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.42** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.94 | **3.07** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.52 | **1.60** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 10.33 | **11.86** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 3.91 | **4.40** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.44 | **3.60** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.13 | **2.19** |
+
+### Lille vs Strasbourg
+01-03 17:15 · 进球期望 1.63 : 1.06
+
+```
+20270103-F1-Lille-Strasbourg
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.88 | **1.94** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.13 | **2.29** |
+| 大于 1.5 球 | Über 1,5 | 1.32 | **1.37** |
+| 小于 1.5 球 | Unter 1,5 | 4.08 | **4.33** |
+| 大于 3.5 球 | Über 3,5 | 3.53 | **3.74** |
+| 小于 3.5 球 | Unter 3,5 | 1.40 | **1.44** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.32 | **1.36** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.00 | **2.07** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.41** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.48 | **1.55** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.07 | **3.25** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.74 | **4.29** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.83 | **12.18** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.07 | **2.16** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.49 | **3.59** |
+
+### Paris FC vs Le Havre
+01-03 17:15 · 进球期望 2.40 : 0.81
+
+```
+20270103-F1-ParisFC-LeHavre
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.96 | **2.02** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.04 | **2.19** |
+| 大于 1.5 球 | Über 1,5 | 1.20 | **1.24** |
+| 小于 1.5 球 | Unter 1,5 | 6.05 | **6.42** |
+| 大于 3.5 球 | Über 3,5 | 2.49 | **2.64** |
+| 小于 3.5 球 | Unter 3,5 | 1.67 | **1.73** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.12 | **1.15** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 3.60 | **3.73** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.21 | **1.27** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.14 | **1.19** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 7.97 | **8.38** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 2.00 | **2.30** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 32.12 | **36.13** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.44 | **1.51** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 5.12 | **5.27** |
+
+### Lens vs Paris SG
+01-03 20:45 · 进球期望 1.21 : 2.25
+
+```
+20270103-F1-Lens-ParisSG
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.58 | **1.63** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.71 | **2.91** |
+| 大于 1.5 球 | Über 1,5 | 1.16 | **1.20** |
+| 小于 1.5 球 | Unter 1,5 | 7.35 | **7.80** |
+| 大于 3.5 球 | Über 3,5 | 2.20 | **2.33** |
+| 小于 3.5 球 | Unter 3,5 | 1.83 | **1.89** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 2.53 | **2.61** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.23 | **1.28** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.26 | **1.32** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 4.18 | **4.35** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.31 | **1.39** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 13.24 | **15.21** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 2.58 | **2.90** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.94 | **3.08** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.52 | **1.57** |
+
 ## 法乙
 
 ### Clermont vs Pau FC
@@ -1821,6 +1169,131 @@
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.64 | **3.80** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.83 | **1.89** |
 
+### Inter vs Sassuolo
+01-03 12:30 · 进球期望 2.96 : 0.87
+
+```
+20270103-I1-Inter-Sassuolo
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.80 | **1.86** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.25 | **2.41** |
+| 大于 1.5 球 | Über 1,5 | 1.11 | **1.15** |
+| 小于 1.5 球 | Unter 1,5 | 9.78 | **10.38** |
+| 大于 3.5 球 | Über 3,5 | 1.88 | **1.99** |
+| 小于 3.5 球 | Unter 3,5 | 2.14 | **2.21** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.08 | **1.12** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 4.78 | **4.95** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.15 | **1.21** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.10 | **1.14** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 11.23 | **11.78** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 1.66 | **1.91** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 42.41 | **47.71** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.26 | **1.32** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 4.60 | **4.74** |
+
+### Como vs Lecce
+01-03 15:00 · 进球期望 2.61 : 0.74
+
+```
+20270103-I1-Como-Lecce
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.04 | **2.11** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.96 | **2.10** |
+| 大于 1.5 球 | Über 1,5 | 1.17 | **1.22** |
+| 小于 1.5 球 | Unter 1,5 | 6.72 | **7.13** |
+| 大于 3.5 球 | Über 3,5 | 2.32 | **2.45** |
+| 小于 3.5 球 | Unter 3,5 | 1.76 | **1.82** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.09 | **1.12** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 4.35 | **4.50** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.18 | **1.23** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.10 | **1.14** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 10.69 | **11.23** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 1.79 | **2.05** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 45.17 | **50.82** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.36 | **1.42** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 5.86 | **6.03** |
+
+### Udinese vs Atalanta
+01-03 15:00 · 进球期望 1.31 : 1.72
+
+```
+20270103-I1-Udinese-Atalanta
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.65 | **1.70** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.53 | **2.71** |
+| 大于 1.5 球 | Über 1,5 | 1.23 | **1.28** |
+| 小于 1.5 球 | Unter 1,5 | 5.28 | **5.61** |
+| 大于 3.5 球 | Über 3,5 | 2.78 | **2.95** |
+| 小于 3.5 球 | Unter 3,5 | 1.56 | **1.61** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.87 | **1.93** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.40 | **1.45** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.33 | **1.39** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 2.62 | **2.73** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.62 | **1.71** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 7.95 | **9.14** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 3.97 | **4.47** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.65 | **2.77** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.95 | **2.01** |
+
+### Parma vs Napoli
+01-03 18:00 · 进球期望 0.81 : 2.21
+
+```
+20270103-I1-Parma-Napoli
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.01 | **2.07** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.99 | **2.13** |
+| 大于 1.5 球 | Über 1,5 | 1.24 | **1.28** |
+| 小于 1.5 球 | Unter 1,5 | 5.21 | **5.52** |
+| 大于 3.5 球 | Über 3,5 | 2.80 | **2.97** |
+| 小于 3.5 球 | Unter 3,5 | 1.55 | **1.61** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 3.23 | **3.32** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.13 | **1.17** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.24 | **1.30** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 6.86 | **7.13** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.17 | **1.23** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 28.11 | **32.30** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 2.19 | **2.46** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 5.18 | **5.41** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.54 | **1.59** |
+
+### Bologna vs Juventus
+01-03 20:45 · 进球期望 0.97 : 1.48
+
+```
+20270103-I1-Bologna-Juventus
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.06 | **2.12** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.94 | **2.09** |
+| 大于 1.5 球 | Über 1,5 | 1.41 | **1.46** |
+| 小于 1.5 球 | Unter 1,5 | 3.43 | **3.64** |
+| 大于 3.5 球 | Über 3,5 | 4.31 | **4.57** |
+| 小于 3.5 球 | Unter 3,5 | 1.30 | **1.35** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.94 | **1.99** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.32 | **1.36** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.38 | **1.45** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 3.00 | **3.13** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.50 | **1.59** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 11.40 | **13.10** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 4.07 | **4.58** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.95 | **4.12** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.30 | **2.37** |
+
 ## 葡超
 
 ### Sp Lisbon vs Santa Clara
@@ -1847,6 +1320,56 @@
 | 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 36.87 | **41.48** |
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.50 | **1.57** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 6.10 | **6.28** |
+
+### Moreirense vs Academico Viseu
+01-03 16:30 · 进球期望 1.28 : 1.24
+
+```
+20270103-P1-Moreirense-AcademicoViseu
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.92 | **1.98** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.08 | **2.23** |
+| 大于 1.5 球 | Über 1,5 | 1.38 | **1.43** |
+| 小于 1.5 球 | Unter 1,5 | 3.62 | **3.84** |
+| 大于 3.5 球 | Über 3,5 | 4.05 | **4.29** |
+| 小于 3.5 球 | Unter 3,5 | 1.33 | **1.37** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.54 | **1.58** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.59 | **1.64** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.39 | **1.46** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.95 | **2.03** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.06 | **2.18** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 6.02 | **6.92** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 6.54 | **7.35** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.73 | **2.85** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.84 | **2.93** |
+
+### Guimaraes vs Rio Ave
+01-03 21:30 · 进球期望 2.01 : 0.92
+
+```
+20270103-P1-Guimaraes-RioAve
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.90 | **1.96** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.11 | **2.26** |
+| 大于 1.5 球 | Über 1,5 | 1.26 | **1.30** |
+| 小于 1.5 球 | Unter 1,5 | 4.87 | **5.17** |
+| 大于 3.5 球 | Über 3,5 | 2.97 | **3.15** |
+| 小于 3.5 球 | Unter 3,5 | 1.51 | **1.56** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.19 | **1.23** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.64 | **2.73** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.28 | **1.34** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.26 | **1.31** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 4.87 | **5.14** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 2.61 | **3.00** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 18.50 | **20.82** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.68 | **1.75** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 4.25 | **4.38** |
 
 ## 苏超
 
@@ -1949,6 +1472,56 @@
 | 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 9.45 | **10.64** |
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.05 | **2.14** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.13 | **3.22** |
+
+### Rangers vs Celtic
+01-03 13:00 · 进球期望 1.96 : 1.21
+
+```
+20270103-SC0-Rangers-Celtic
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.65 | **1.70** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.55 | **2.73** |
+| 大于 1.5 球 | Über 1,5 | 1.21 | **1.25** |
+| 小于 1.5 球 | Unter 1,5 | 5.87 | **6.22** |
+| 大于 3.5 球 | Über 3,5 | 2.56 | **2.71** |
+| 小于 3.5 球 | Unter 3,5 | 1.64 | **1.70** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.29 | **1.33** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.19 | **2.27** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.30 | **1.36** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.42 | **1.48** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.39 | **3.57** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.11 | **3.58** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.80 | **12.15** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.72 | **1.79** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.94 | **3.03** |
+
+### St Mirren vs Aberdeen
+01-03 15:30 · 进球期望 1.50 : 1.39
+
+```
+20270103-SC0-StMirren-Aberdeen
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.69 | **1.74** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.44 | **2.62** |
+| 大于 1.5 球 | Über 1,5 | 1.26 | **1.31** |
+| 小于 1.5 球 | Unter 1,5 | 4.78 | **5.07** |
+| 大于 3.5 球 | Über 3,5 | 3.03 | **3.21** |
+| 小于 3.5 球 | Unter 3,5 | 1.49 | **1.54** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.53 | **1.58** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.65 | **1.71** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.41** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.88 | **1.96** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.14 | **2.26** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.15 | **5.92** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 6.21 | **6.99** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.26 | **2.36** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.46 | **2.54** |
 
 ## 苏冠
 
@@ -2433,6 +2006,131 @@
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 5.15 | **5.39** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.21 | **1.25** |
 
+### Villarreal vs Sevilla
+01-03 14:00 · 进球期望 1.84 : 1.26
+
+```
+20270103-SP1-Villarreal-Sevilla
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.64 | **1.69** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.56 | **2.74** |
+| 大于 1.5 球 | Über 1,5 | 1.22 | **1.26** |
+| 小于 1.5 球 | Unter 1,5 | 5.59 | **5.93** |
+| 大于 3.5 球 | Über 3,5 | 2.66 | **2.82** |
+| 小于 3.5 球 | Unter 3,5 | 1.60 | **1.66** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.35 | **1.39** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.02 | **2.09** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.31 | **1.38** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.51 | **1.57** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.96 | **3.12** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.51 | **4.03** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 9.18 | **10.33** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.82 | **1.90** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.78 | **2.86** |
+
+### Real Madrid vs Getafe
+01-03 16:15 · 进球期望 3.33 : 0.50
+
+```
+20270103-SP1-RealMadrid-Getafe
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.61 | **2.68** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.62 | **1.74** |
+| 大于 1.5 球 | Über 1,5 | 1.11 | **1.15** |
+| 小于 1.5 球 | Unter 1,5 | 9.72 | **10.32** |
+| 大于 3.5 球 | Über 3,5 | 1.88 | **1.99** |
+| 小于 3.5 球 | Unter 3,5 | 2.14 | **2.21** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.03 | **1.06** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 9.36 | **9.69** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.09 | **1.14** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.03 | **1.07** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 34.47 | **36.08** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 1.35 | **1.55** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 183.64 | **206.60** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.18 | **1.24** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 10.92 | **11.25** |
+
+### Malaga vs Elche
+01-03 18:30 · 进球期望 1.48 : 1.42
+
+```
+20270103-SP1-Malaga-Elche
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.69 | **1.74** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.45 | **2.63** |
+| 大于 1.5 球 | Über 1,5 | 1.26 | **1.31** |
+| 小于 1.5 球 | Unter 1,5 | 4.80 | **5.09** |
+| 大于 3.5 球 | Über 3,5 | 3.02 | **3.20** |
+| 小于 3.5 球 | Unter 3,5 | 1.49 | **1.55** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.56 | **1.61** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.62 | **1.68** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.35 | **1.41** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.94 | **2.02** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.07 | **2.19** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.38 | **6.18** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 5.91 | **6.65** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.30 | **2.40** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.40 | **2.47** |
+
+### Santander vs Ath Bilbao
+01-03 18:30 · 进球期望 1.28 : 2.15
+
+```
+20270103-SP1-Santander-AthBilbao
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.56 | **1.60** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.80 | **3.00** |
+| 大于 1.5 球 | Über 1,5 | 1.16 | **1.20** |
+| 小于 1.5 球 | Unter 1,5 | 7.19 | **7.63** |
+| 大于 3.5 球 | Über 3,5 | 2.23 | **2.36** |
+| 小于 3.5 球 | Unter 3,5 | 1.81 | **1.87** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 2.31 | **2.38** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.28 | **1.32** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.27 | **1.33** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 3.60 | **3.75** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.38 | **1.46** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 11.01 | **12.65** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 2.85 | **3.21** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.73 | **2.85** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 1.58 | **1.63** |
+
+### Celta vs La Coruna
+01-03 21:00 · 进球期望 1.55 : 0.98
+
+```
+20270103-SP1-Celta-LaCoruna
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.01 | **2.07** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.99 | **2.13** |
+| 大于 1.5 球 | Über 1,5 | 1.38 | **1.43** |
+| 小于 1.5 球 | Unter 1,5 | 3.64 | **3.86** |
+| 大于 3.5 球 | Über 3,5 | 4.02 | **4.25** |
+| 小于 3.5 球 | Unter 3,5 | 1.33 | **1.38** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.30 | **1.34** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.00 | **2.07** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.43** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.46 | **1.53** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.16 | **3.34** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.81 | **4.38** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 11.88 | **13.36** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.17 | **2.27** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.91 | **4.02** |
+
 ## 西乙
 
 ### Eibar vs Sociedad B
@@ -2534,3 +2232,128 @@
 | 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 6.56 | **7.38** |
 | 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.81 | **2.93** |
 | 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.89 | **2.98** |
+
+### Cordoba vs Andorra
+01-03 14:00 · 进球期望 1.93 : 1.28
+
+```
+20270103-SP2-Cordoba-Andorra
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.61 | **1.65** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.65 | **2.84** |
+| 大于 1.5 球 | Über 1,5 | 1.20 | **1.24** |
+| 小于 1.5 球 | Unter 1,5 | 6.07 | **6.44** |
+| 大于 3.5 球 | Über 3,5 | 2.50 | **2.65** |
+| 小于 3.5 球 | Unter 3,5 | 1.67 | **1.72** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.33 | **1.37** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.08 | **2.15** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.30 | **1.36** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.48 | **1.54** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.09 | **3.26** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.31 | **3.81** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 9.47 | **10.65** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 1.74 | **1.82** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.72 | **2.80** |
+
+### Cadiz vs Albacete
+01-03 16:15 · 进球期望 1.39 : 1.36
+
+```
+20270103-SP2-Cadiz-Albacete
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.78 | **1.83** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.29 | **2.45** |
+| 大于 1.5 球 | Über 1,5 | 1.31 | **1.35** |
+| 小于 1.5 球 | Unter 1,5 | 4.25 | **4.51** |
+| 大于 3.5 球 | Über 3,5 | 3.39 | **3.59** |
+| 小于 3.5 球 | Unter 3,5 | 1.42 | **1.47** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.56 | **1.61** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.59 | **1.65** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.37 | **1.43** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.96 | **2.05** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.04 | **2.16** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 5.72 | **6.57** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 6.04 | **6.80** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.48 | **2.59** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.55 | **2.62** |
+
+### Las Palmas vs Tenerife
+01-03 18:30 · 进球期望 1.45 : 1.03
+
+```
+20270103-SP2-LasPalmas-Tenerife
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.01 | **2.07** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.99 | **2.13** |
+| 大于 1.5 球 | Über 1,5 | 1.40 | **1.45** |
+| 小于 1.5 球 | Unter 1,5 | 3.50 | **3.71** |
+| 大于 3.5 球 | Über 3,5 | 4.21 | **4.46** |
+| 小于 3.5 球 | Unter 3,5 | 1.31 | **1.36** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.35 | **1.39** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.86 | **1.92** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.38 | **1.45** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.57 | **1.63** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 2.77 | **2.93** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 4.34 | **4.99** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 10.11 | **11.37** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.35 | **2.46** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 3.65 | **3.76** |
+
+### Oviedo vs Castellon
+01-03 18:30 · 进球期望 1.05 : 1.58
+
+```
+20270103-SP2-Oviedo-Castellon
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 1.92 | **1.97** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 2.09 | **2.24** |
+| 大于 1.5 球 | Über 1,5 | 1.34 | **1.39** |
+| 小于 1.5 球 | Unter 1,5 | 3.92 | **4.16** |
+| 大于 3.5 球 | Über 3,5 | 3.69 | **3.91** |
+| 小于 3.5 球 | Unter 3,5 | 1.37 | **1.42** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.97 | **2.03** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 1.32 | **1.37** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.42** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 3.01 | **3.14** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 1.50 | **1.59** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 10.74 | **12.34** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 3.86 | **4.34** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 3.55 | **3.71** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 2.13 | **2.19** |
+
+### Mallorca vs Sp Gijon
+01-03 21:00 · 进球期望 1.57 : 0.87
+
+```
+20270103-SP2-Mallorca-SpGijon
+```
+
+| 选项 | Tipico 里叫 | 公平 | **门槛** |
+|---|---|---|---|
+| 双方都进球：是 | Beide Teams treffen: Ja | 2.15 | **2.21** |
+| 双方都进球：否 | Beide Teams treffen: Nein | 1.87 | **2.01** |
+| 大于 1.5 球 | Über 1,5 | 1.42 | **1.47** |
+| 小于 1.5 球 | Unter 1,5 | 3.40 | **3.61** |
+| 大于 3.5 球 | Über 3,5 | 4.36 | **4.62** |
+| 小于 3.5 球 | Unter 3,5 | 1.30 | **1.34** |
+| 双重机会：主胜或平 | Doppelte Chance 1X | 1.25 | **1.29** |
+| 双重机会：客胜或平 | Doppelte Chance X2 | 2.14 | **2.22** |
+| 双重机会：不平 | Doppelte Chance 12 | 1.36 | **1.43** |
+| 平局退款：主胜 | Unentschieden keine Wette: Heim | 1.38 | **1.44** |
+| 平局退款：客胜 | Unentschieden keine Wette: Gast | 3.64 | **3.85** |
+| 主让 1 球（三项）：主胜 | Handicap 0:1 Heim | 3.52 | **4.04** |
+| 客让 1 球（三项）：客胜 | Handicap 1:0 Gast | 14.90 | **16.76** |
+| 主队进球：大于 1.5 | Heim Tore Über 1,5 | 2.15 | **2.25** |
+| 客队进球：大于 1.5 | Gast Tore Über 1,5 | 4.63 | **4.77** |
